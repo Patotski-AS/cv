@@ -53,14 +53,20 @@
         type: "button",
         className: "btn btn-primary",
         id: "btn-print-short",
-        text: "Краткое CV (PDF)",
-        title: "1 лист, до 2 страниц",
+        text: "ATS PDF (1 page)",
+        title: "Clean 1-page ATS resume",
+      }),
+      el("a", {
+        href: "resume.docx",
+        className: "btn btn-ghost",
+        download: "Andrey_Pototskiy_Android_Developer.docx",
+        text: "Download DOCX",
       }),
       el("button", {
         type: "button",
         className: "btn btn-ghost",
         id: "btn-print",
-        text: "Полное CV (PDF)",
+        text: "Full PDF",
       }),
       el("button", {
         type: "button",
@@ -153,12 +159,9 @@
 
   function renderSkills(root) {
     const groups = [
-      { title: "Языки", items: data.skills.languages },
-      { title: "Android / UI", items: data.skills.android },
-      { title: "Архитектура", items: data.skills.architecture },
-      { title: "Async", items: data.skills.async },
-      { title: "Данные и сеть", items: data.skills.dataNetwork },
-      { title: "DI и инструменты", items: data.skills.diTools.concat(data.skills.other) },
+      { title: "Languages", items: data.skills.languages },
+      { title: "Frameworks", items: data.skills.frameworks || data.skills.android },
+      { title: "Tools", items: data.skills.tools || data.skills.diTools },
     ];
 
     root.appendChild(
@@ -290,14 +293,20 @@
               type: "button",
               className: "btn btn-primary btn-lg",
               id: "btn-print-short-bottom",
-              text: "Краткое CV (PDF)",
-              title: "1 лист, до 2 страниц",
+              text: "ATS PDF (1 page)",
+              title: "Clean 1-page ATS resume",
+            }),
+            el("a", {
+              href: "resume.docx",
+              className: "btn btn-ghost btn-lg",
+              download: "Andrey_Pototskiy_Android_Developer.docx",
+              text: "Download DOCX",
             }),
             el("button", {
               type: "button",
               className: "btn btn-ghost btn-lg",
               id: "btn-print-bottom",
-              text: "Полное CV (PDF)",
+              text: "Full PDF",
             }),
             el("button", {
               type: "button",
@@ -305,7 +314,7 @@
               id: "btn-md-bottom",
               text: "Markdown",
             }),
-            linkButton(`mailto:${contacts.email}`, "Написать на email", "btn btn-ghost btn-lg"),
+            linkButton(`mailto:${contacts.email}`, "Email", "btn btn-ghost btn-lg"),
           ]),
           el(
             "div",
@@ -366,36 +375,45 @@
       host = el("article", {
         id: "short-cv",
         className: "short-cv",
-        "aria-label": "Краткое резюме для печати",
+        "aria-label": "ATS short resume for print",
       });
       document.body.appendChild(host);
     }
 
     const { person, contacts } = data;
-    const contactLine = [
-      contacts.email,
+    const contactParts = [
       contacts.phone,
-      contacts.city + " · удалённо",
-      contacts.github.replace("https://", ""),
-      contacts.linkedin.replace("https://www.", ""),
-    ].join(" · ");
+      contacts.email,
+      contacts.linkedin,
+      contacts.github,
+    ];
+    if (contacts.playStore) contactParts.push(contacts.playStore);
 
     host.replaceChildren(
       el("header", { className: "short-cv__header" }, [
-        el("h1", { text: person.name }),
-        el("p", { className: "short-cv__role", text: `${person.role} · ${person.headline}` }),
-        el("p", { className: "short-cv__contacts", text: contactLine }),
+        el("h1", { text: `${person.name} / ${person.nameEn}` }),
+        el("p", {
+          className: "short-cv__role",
+          text: short.titleLine || person.headline,
+        }),
+        el("p", { className: "short-cv__contacts", text: contactParts.join(" | ") }),
+        el("p", {
+          className: "short-cv__contacts",
+          text: `${contacts.city} | Remote`,
+        }),
       ]),
       el("section", null, [
-        el("h2", { text: "О себе" }),
+        el("h2", { text: "Professional Summary" }),
         el("p", { text: short.summary }),
       ]),
       el("section", null, [
-        el("h2", { text: "Навыки" }),
-        el("p", { text: short.skills }),
+        el("h2", { text: "Skills" }),
+        ...(short.skillGroups || []).map((g) =>
+          el("p", { html: `<strong>${g.title}:</strong> ${g.items}` })
+        ),
       ]),
       el("section", null, [
-        el("h2", { text: "Опыт работы" }),
+        el("h2", { text: "Work Experience" }),
         ...short.experience.map((job) =>
           el("div", { className: "short-cv__job" }, [
             el("p", {
@@ -412,15 +430,20 @@
         ),
       ]),
       el("section", null, [
-        el("h2", { text: "Проекты" }),
-        el(
-          "ul",
-          null,
-          short.projects.map((p) => el("li", { text: `${p.title}: ${p.text}` }))
+        el("h2", { text: "Projects" }),
+        ...short.projects.map((p) =>
+          el("div", { className: "short-cv__job" }, [
+            el("p", { className: "short-cv__job-title", text: p.title }),
+            el(
+              "ul",
+              null,
+              (p.bullets || [p.text]).filter(Boolean).map((b) => el("li", { text: b }))
+            ),
+          ])
         ),
       ]),
       el("section", null, [
-        el("h2", { text: "Образование" }),
+        el("h2", { text: "Education & Certificates" }),
         el("p", { text: short.education }),
       ])
     );
@@ -447,14 +470,20 @@
       lines.push(p);
       lines.push("");
     });
-    lines.push("### Ключевые навыки");
-    lines.push(`- Языки: ${skills.languages.join(", ")}`);
-    lines.push(`- Android / UI: ${skills.android.join(", ")}`);
-    lines.push(`- Архитектура: ${skills.architecture.join(", ")}`);
-    lines.push(`- Async: ${skills.async.join(", ")}`);
-    lines.push(`- Данные и сеть: ${skills.dataNetwork.join(", ")}`);
-    lines.push(`- DI и инструменты: ${skills.diTools.join(", ")}`);
-    lines.push(`- Другое: ${skills.other.join(", ")}`);
+    lines.push("### Skills");
+    if (skills.frameworks && skills.tools) {
+      lines.push(`- Languages: ${skills.languages.join(", ")}`);
+      lines.push(`- Frameworks: ${skills.frameworks.join(", ")}`);
+      lines.push(`- Tools: ${skills.tools.join(", ")}`);
+    } else {
+      lines.push(`- Languages: ${skills.languages.join(", ")}`);
+      lines.push(`- Android / UI: ${skills.android.join(", ")}`);
+      lines.push(`- Architecture: ${skills.architecture.join(", ")}`);
+      lines.push(`- Async: ${skills.async.join(", ")}`);
+      lines.push(`- Data / Network: ${skills.dataNetwork.join(", ")}`);
+      lines.push(`- DI / Tools: ${skills.diTools.join(", ")}`);
+      lines.push(`- Other: ${skills.other.join(", ")}`);
+    }
     lines.push("");
     lines.push("### Опыт работы");
     experience.forEach((job) => {

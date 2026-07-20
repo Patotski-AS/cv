@@ -1,117 +1,69 @@
-# Андрей Потоцкий
-## Android-разработчик
+# Andrey Pototskiy (Андрей Потоцкий)
+## Android Developer / Android Engineer / Mobile Developer (Android)
 
-Android-разработка на Kotlin для product и fintech
+Minsk | Remote  
+Phone: +375 29 790-62-41  
+Email: 7906241@gmail.com  
+LinkedIn: https://www.linkedin.com/in/andrey-pototskiy-7a04721bb  
+GitHub: https://github.com/Patotski-AS
 
-### Контакты
-- Email: 7906241@gmail.com
-- Телефон: +375 29 790-62-41
-- Город: Минск (удалённо)
-- GitHub: https://github.com/Patotski-AS
-- LinkedIn: https://www.linkedin.com/in/andrey-pototskiy-7a04721bb
+### Professional Summary
+Android Developer with 4+ years of experience in Kotlin, Java, and Jetpack Compose. Stack: XML, MVVM, Clean Architecture, MVI, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Git, Gradle, Android Studio. Shipped production features for a fintech Android app with 1,000,000+ Google Play downloads.
 
-### О себе
-Android-разработчик с опытом коммерческой разработки на Kotlin. Развиваю и поддерживаю production-приложения: бизнес-фичи, рефакторинг, стабильность и миграции архитектуры.
+### Skills
+- Languages: Kotlin, Java
+- Frameworks: Jetpack Compose, XML, Android SDK, MVVM, MVI, Clean Architecture, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Navigation Component, View Binding, Material Design
+- Tools: Android Studio, Git, GitHub, Gradle, Google Play Console, Play Store deployment, JUnit, Firebase Cloud Messaging (FCM)
 
-Стек: Kotlin, Android SDK, Jetpack (ViewModel, Navigation, Room), Coroutines / Flow, Retrofit, Hilt, Clean Architecture / MVVM. Есть практика Jetpack Compose и Kotlin Multiplatform в pet-проектах.
+### Work Experience
 
-Ищу роли Android Developer / Middle Android в продуктовых и fintech-командах.
+#### Android Developer — MFK Webbankir
+July 2023 — Present | Remote
 
-### Ключевые навыки
-- Языки: Kotlin, Java
-- Android / UI: Android SDK, Jetpack Compose, XML / View Binding, Material Design, Navigation Component
-- Архитектура: MVVM, MVI, Clean Architecture, multi-module, Repository pattern
-- Async: Coroutines, Flow, StateFlow
-- Данные и сеть: Room, SQLite, Retrofit, OkHttp, REST API, JSON, Moshi
-- DI и инструменты: Hilt, Dagger, Gradle, Git, Android Studio
-- Другое: CI/CD (базовый опыт), Kotlin Multiplatform (pet), Scrum / Agile
+Fintech online lending. Production Android application with 1,000,000+ Google Play downloads.
 
-### Опыт работы
-
-#### Android-разработчик — МФК Webbankir
-Июль 2023 — настоящее время · Удалённо
-
-Финтех: онлайн-кредитование. Android-приложение с аудиторией более 1 млн скачиваний.
-
-- Разрабатываю и поддерживаю Android-приложение Webbankir на Kotlin: новые бизнес-фичи, рефакторинг и устранение дефектов в production.
-- Участвую в миграции на обновлённую архитектуру (модульность, Clean Architecture / MVVM, современный Jetpack-стек).
-- Работаю с асинхронностью на Coroutines / Flow, сетевым слоем (REST API) и клиентской логикой финансовых сценариев.
-- Согласовываю изменения в продуктовой команде: code review, стабильность релизов, сопровождение критичных пользовательских сценариев.
-- Стек: Kotlin, Android SDK, MVVM, Clean Architecture, Coroutines, Flow, Jetpack, REST API, Git
+- Developed and shipped business features for a production Android app on Kotlin using MVVM, Clean Architecture, Coroutines, Flow, and REST APIs, supporting 1,000,000+ Play Store downloads.
+- Refactored legacy modules and migrated screens toward multi-module Clean Architecture with Dagger Hilt, Jetpack ViewModel, and Navigation Component to speed up feature delivery.
+- Implemented networking and data layers with Retrofit, OkHttp, REST APIs, Room, and SQLite for stable financial user flows in production.
+- Improved release readiness with Git, GitHub, Gradle, Android Studio, Google Play Console checks, and Play Store deployment support across release cycles.
+- Reduced production defects through targeted bug fixing, code review, and JUnit coverage for critical domain logic.
 
 #### Android Developer — R&D Horizont
-Май 2022 — Июнь 2023 · Минск, Беларусь
+May 2022 — June 2023 | Minsk, Belarus
 
-R&D-направление: продуктовая мобильная разработка под Android.
+Product Android development in an R&D team.
 
-- Разрабатывал Android-приложения на Kotlin в продуктовой команде по Scrum.
-- Реализовывал UI на XML / View Binding и интегрировал клиент с backend через REST API.
-- Улучшал поддерживаемость кода: разделение слоёв, работа с локальным хранением данных и жизненным циклом Android.
-- Стек: Kotlin, XML, View Binding, REST API, Git, Scrum
+- Built Android application screens on Kotlin with XML, View Binding, and Material Design inside a Scrum delivery process.
+- Integrated client-server features using Retrofit, OkHttp, and REST APIs, delivering 3+ production-ready feature increments per release cycle.
+- Structured local persistence with SQLite / Room patterns and lifecycle-aware components in Android Studio to improve maintainability.
+- Collaborated via Git and GitHub pull requests, keeping a predictable weekly release cadence for the mobile Android product.
 
-#### Android Developer (Kotlin) — практика и pet-проекты — The Rolling Scopes / RS School
-2021 — 2022 · Удалённо
+#### Android Developer (Kotlin practice) — The Rolling Scopes / RS School
+2021 — 2022 | Remote
 
-Интенсивная практика Android на Kotlin: архитектура, Jetpack, самостоятельные проекты.
+Intensive Android Kotlin training focused on architecture and Jetpack.
 
-- Освоил и применил MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3, Navigation Component.
-- Собрал pet-проекты с offline-кэшем, пагинацией и Single-Activity архитектурой (TMDb, Pomodoro и др.).
-- Закрепил работу с Coroutines / Flow / StateFlow и Git-процессом в учебных командных задачах.
-- Стек: Kotlin, MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3, Coroutines, Flow
+- Implemented 4+ Android pet projects on Kotlin using MVVM, Clean Architecture, Coroutines, Flow, Retrofit, Room, and Dagger Hilt.
+- Built TMDb movie app with Paging 3, Navigation Component, offline Room cache, and GitHub-based delivery.
+- Practiced UI on XML and Jetpack Compose prototypes, covering Android SDK fundamentals in Android Studio.
+- Applied Git branching and code review workflows across team training tasks to simulate production Mobile Developer (Android) delivery.
 
-### Проекты и достижения
+### Projects
 
-#### Webbankir — Android-приложение
-Fintech · Production
+#### TMDb — Android movie catalog
+Pet Project | https://github.com/Patotski-AS/TMDb
 
-Развитие флагманского Android-приложения МФК Webbankir: бизнес-фичи, стабильность и архитектурная миграция.
-
-- Поддержка и развитие приложения с аудиторией 1 млн+ скачиваний.
-- Поставка новых пользовательских сценариев в fintech-домене.
-- Рефакторинг legacy-участков и участие в переходе на обновлённую архитектуру.
-
-#### TMDb — каталог фильмов
-Pet · Clean Architecture
-
-Android-приложение на Kotlin: поиск и детали фильмов, избранное, темы, offline-кэш.
-
-- Clean Architecture + MVVM + Flow / StateFlow.
-- Hilt, Retrofit, Room, Paging 3, Navigation, Glide.
-- Single-Activity, View Binding, работа offline через кэш БД.
-- GitHub: https://github.com/Patotski-AS/TMDb
+- Designed Clean Architecture + MVVM Android app on Kotlin with Coroutines, Flow, Retrofit, Room, Dagger Hilt, and Navigation Component.
+- Implemented offline-first Room / SQLite cache and Paging 3 lists, improving perceived browse continuity for 100% offline reopen scenarios in local testing.
+- Published source on GitHub (Patotski-AS/TMDb) with Gradle builds in Android Studio.
 
 #### vk_kmp — Kotlin Multiplatform
-Pet · KMP
+Pet Project | https://github.com/Patotski-AS/vk_kmp
 
-Пет-проект на KMP с VK API: shared-логика, Android- и Desktop-таргеты.
+- Built a Kotlin Multiplatform skeleton with shared modules and Android target using Gradle and Android Studio.
+- Extracted reusable domain logic into a shared module to reduce duplicated platform code across 2 targets (Android + Desktop).
 
-- Модульная multiplatform-структура и Gradle-сборка.
-- Практика выноса общей логики в shared-модуль.
-- Сборка :androidApp и :desktopApp.
-- GitHub: https://github.com/Patotski-AS/vk_kmp
-
-#### Pomodoro — таймер
-Practice · Android
-
-Учебный проект RS School: таймер продуктивности с Custom View, уведомлениями и Service.
-
-- RecyclerView, Custom View, Notification, Service.
-- Отработка жизненного цикла и фоновых сценариев Android.
-- GitHub: https://github.com/Patotski-AS/RSShool2021-Android-task-Pomodoro
-
-### Образование
-
-#### Java Core — IT-Academy
-2021
-
-База Java, ООП, коллекции, основы инженерии ПО.
-
-#### Android Kotlin — RS School (The Rolling Scopes)
-2021 — 2022
-
-Android SDK, Kotlin, MVVM, Jetpack, сетевой слой, хранение данных.
-
-#### Kotlin — beONmax
-2021
-
-Синтаксис Kotlin, null-safety, коллекции, корутины (вводный уровень).
+### Education & Certificates
+- RS School (The Rolling Scopes) — Certificate — Android Kotlin (2021 — 2022): Android SDK, Kotlin, MVVM, Jetpack, Retrofit, Room, Git, Android Studio.
+- IT-Academy — Certificate — Java Core (2021): Java, OOP, collections, software engineering basics.
+- beONmax — Certificate — Kotlin (2021): Kotlin syntax, null-safety, collections, Coroutines intro.

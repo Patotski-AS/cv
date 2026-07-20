@@ -734,7 +734,7 @@ main {
 /* ========== PRINT / PDF ========== */
 @media print {
   @page {
-    margin: 14mm 12mm;
+    margin: 10mm 12mm;
   }
 
   :root {
@@ -835,9 +835,12 @@ main {
 
   body.printing-short .short-cv {
     display: block !important;
-    color: #111;
+    color: #000 !important;
+    background: #fff !important;
+    font-family: Arial, Helvetica, sans-serif !important;
     font-size: 9.5pt;
-    line-height: 1.35;
+    line-height: 1.32;
+    max-width: 100%;
   }
 
   body.printing-short .short-cv h1 {

@@ -1,111 +1,63 @@
-# Настройки и принципы ATS/HH-резюме
+# ATS / HH правила для Android-резюме
 
-Этот файл — рабочий чеклист при правке контента. Сами данные резюме правятся в одном месте: **`resume-data.js`**.
+Используется при правке `resume-data.js`, `resume.md` и генерации `resume.docx`.
 
-После изменения `resume-data.js` обновите зеркало **`resume.md`** (тот же текст) — его скачивают рекрутеры и парсят ATS.  
-Краткое PDF (1 лист) правится в блоке **`short`** того же файла.
+## Формат для откликов
 
----
+- Только **`.docx`** или чистый **`.pdf`** (кнопка **ATS PDF** / файл `resume.docx`).
+- Один столбец, вертикальный текст.
+- Без графики, таблиц, колонок, колонтитулов, картинок, иконок, цветных блоков.
+- Шрифт: Calibri / Arial.
+- Объём: **1 страница** при опыте до 7 лет (краткая версия `short`).
 
-## 1. Цель
+## Порядок разделов
 
-Резюме должно одновременно:
+1. Contacts  
+2. Professional Summary (макс. 3 строки)  
+3. Skills (Languages / Frameworks / Tools)  
+4. Work Experience (reverse chronological, 3–5 bullets)  
+5. Projects  
+6. Education & Certificates  
 
-1. проходить автофильтры HH / ATS (ключевые слова, структура, plain text);
-2. читаться человеком за 20–30 секунд (метрики, ясная роль, стек).
+## Ключевые слова (держать в резюме)
 
----
+**Roles:** Android Developer, Android Engineer, Mobile Developer (Android)
 
-## 2. Структура (стандартные заголовки)
+**Stack:** Kotlin, Java, Jetpack Compose, XML, MVVM, Clean Architecture, MVI, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Git, GitHub, Gradle, Android Studio, Google Play Console, Play Store deployment, JUnit, Firebase Cloud Messaging (FCM)
 
-Используйте привычные для ATS названия:
+Под конкретную вакансию: добавьте **дословно** недостающие термины из описания (RxJava2, Koin, Espresso, Dagger 2 и т.д.) в Skills и/или 1 bullet опыта — только если есть реальный опыт.
 
-- О себе (summary)
-- Ключевые навыки
-- Опыт работы
-- Проекты / достижения
-- Образование
-- Контакты
+## Формула буллета
 
-Не используйте креативные заголовки вроде «Мой путь» или «Что умею» как единственные H2.
+`[Action verb] + [what] + [technologies] + [metric]`
 
----
+Хорошо: *Developed checkout on Kotlin with Jetpack Navigation, increasing purchase conversion by 22%.*  
+Плохо: *Participated in mobile app development.*
 
-## 3. Ключевые слова (Android)
+Глаголы: Developed, Implemented, Refactored, Optimized, Migrated, Reduced, Increased, Built, Shipped.
 
-Вплетайте естественно в summary, навыки и буллеты опыта (без keyword stuffing):
+## Цифры
 
-| Группа | Термины |
-|--------|---------|
-| Языки | Kotlin, Java |
-| UI | Jetpack Compose, XML, View Binding, Material Design |
-| Архитектура | MVVM, MVI, Clean Architecture, multi-module |
-| Async | Coroutines, Flow, StateFlow |
-| Данные / сеть | Room, SQLite, Retrofit, OkHttp, REST API, JSON |
-| DI / навигация | Hilt, Dagger, Navigation Component |
-| Качество | unit-тесты, code review, рефакторинг |
-| Процессы | Git, Gradle, CI/CD, Agile / Scrum |
-| Платформа | Android SDK, Google Play |
+В каждом месте работы — хотя бы один пункт с числом (downloads, %, modules, targets, increments, years).  
+Не выдумывайте метрики. Если точной цифры нет — используйте проверяемый масштаб (например, 1,000,000+ downloads).
 
-Берите формулировки из 5–10 целевых вакансий и сверяйте совпадения.
+## Как обновить файлы
 
----
+1. Правите `resume-data.js` (полный сайт + объект `short` для 1-page ATS).  
+2. Синхронизируйте `resume.md`.  
+3. Сгенерируйте DOCX:
 
-## 4. Формулировки опыта
+```bash
+python3 generate_docx.py
+```
 
-Шаблон буллета:
+4. Проверьте ATS PDF в браузере: **ATS PDF (1 page)** → Save as PDF.
 
-> **Действие** + **технология/контекст** + **результат** (число, масштаб, эффект)
+## Чек-лист перед откликом
 
-Хорошо:
-
-- Реализовал бизнес-фичи в Android-приложении fintech с аудиторией **1 млн+** скачиваний на Kotlin / Coroutines / Flow.
-
-Плохо:
-
-- Занимался разработкой приложений.
-- Kotlin, Java, Android, Compose, MVVM, Room… (стена слов без контекста)
-
----
-
-## 5. Метрики
-
-Предпочитайте измеримое:
-
-- объём аудитории / скачивания;
-- срок роли;
-- число модулей / приложений;
-- сокращение времени релиза / багов (только если правда);
-- участие в миграции архитектуры (укажите, что именно меняли).
-
-Не выдумывайте проценты. Если точной цифры нет — опишите масштаб качественно, но честно.
-
----
-
-## 6. ATS-friendly формат
-
-- Один столбец, без таблиц и иконок в текстовой версии.
-- PDF через печать браузера (`Скачать PDF`) — без навбара и кнопок.
-- Markdown (`resume.md`) — plain text, списки `-`, заголовки `#`.
-- Контакты текстом: email, телефон, LinkedIn, GitHub (полные URL).
-
----
-
-## 7. Как править сайт
-
-1. Откройте `resume-data.js` — контакты, summary, навыки, опыт, проекты, образование.
-2. Синхронизируйте тот же текст в `resume.md`.
-3. Откройте `index.html` в браузере — контент подтянется из `resume-data.js`.
-4. Проверьте печать: «Скачать PDF» → Сохранить как PDF.
-5. Проверьте «Скачать Markdown».
-
----
-
-## 8. Быстрый self-check перед откликом
-
-- [ ] В заголовке есть целевая роль: Android-разработчик / Android Developer
-- [ ] В навыках есть Kotlin, Coroutines, Jetpack / Compose, MVVM, Room, Retrofit
-- [ ] В опыте есть буллеты «действие → результат»
-- [ ] Есть хотя бы одна метрика масштаба (например, 1 млн+ скачиваний)
-- [ ] PDF и Markdown открываются и читаются без вёрстки-«каши»
-- [ ] Нет выдуманных технологий и цифр
+- [ ] В саммари есть Android, Kotlin, Jetpack Compose и годы опыта  
+- [ ] Skills = Languages / Frameworks / Tools, без процентов и звёзд  
+- [ ] Все ключевые слова из вакансии встречаются в Skills или Experience  
+- [ ] В каждом месте работы есть пункт с цифрой  
+- [ ] Нет таблиц, колонок, картинок  
+- [ ] Файл для отправки: `.docx` или текстовый `.pdf`  

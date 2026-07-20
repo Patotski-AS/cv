@@ -1,82 +1,62 @@
-# CV — Андрей Потоцкий
+# CV — Andrey Pototskiy (Android Developer)
 
-Публичный одностраничный CV-сайт Android-разработчика.  
-Дизайн и структура ориентированы на [MozgovoyAA/cv](https://github.com/MozgovoyAA/cv).  
-Текст оптимизирован под HH/ATS (см. `settings_resume.md`).
+ATS-optimized Android Developer resume site + downloadable **DOCX** / **1-page PDF**.  
+Design reference: [MozgovoyAA/cv](https://github.com/MozgovoyAA/cv).  
+Writing rules: `settings_resume.md`.
 
-## Файлы
+## Files
 
-| Файл | Назначение |
-|------|------------|
-| `index.html` | Страница сайта |
-| `styles.css` | Стили + print/PDF |
-| `resume-data.js` | **Единый источник контента** |
-| `script.js` | Рендер страницы, PDF и Markdown |
-| `resume.md` | ATS-friendly текстовая версия |
-| `settings_resume.md` | Принципы написания под HH/ATS |
+| File | Purpose |
+|------|---------|
+| `index.html` | Website shell |
+| `styles.css` | Screen styles + clean print/PDF |
+| `resume-data.js` | **Single content source** (full + `short`) |
+| `script.js` | Render, ATS PDF, full PDF, Markdown |
+| `resume.md` | Plain-text ATS version |
+| `resume.docx` | ATS Word file for HH upload |
+| `generate_docx.py` | Rebuild `resume.docx` |
+| `settings_resume.md` | ATS rules checklist |
 
-## Как открыть локально
+## Open locally (Windows)
 
-Сборка не нужна.
+Just open `index.html` in Chrome/Edge.
 
-### Самый простой способ (Windows / macOS / Linux)
-
-Откройте `index.html` двойным кликом или перетащите файл в Chrome / Edge / Firefox.
-
-### Локальный сервер (по желанию)
-
-**Windows (PowerShell):**
+Optional server:
 
 ```powershell
-# если установлен Python Launcher:
 py -m http.server 8080
-
-# или:
-python -m http.server 8080
+# or: python -m http.server 8080
 ```
 
-Если пишет `Python was not found` — Python не установлен. Тогда просто откройте `index.html` в браузере (сервер не обязателен) или поставьте Python с https://www.python.org/downloads/ и отметьте **Add python.exe to PATH**.
+## Downloads (for recruiters / HH bots)
 
-**macOS / Linux:**
+1. **ATS PDF (1 page)** — clean single-column print, Calibri/Arial-like, no UI chrome. Save as PDF.  
+2. **Download DOCX** — `resume.docx` (preferred for many ATS).  
+3. **Full PDF** — full website print.  
+4. **Markdown** — generated from `resume-data.js`.
+
+## Edit content
+
+1. Edit `resume-data.js`  
+   - full site blocks  
+   - **`short`** = 1-page ATS PDF text  
+2. Mirror text into `resume.md`  
+3. Regenerate Word file:
 
 ```bash
-python3 -m http.server 8080
+pip install python-docx
+python3 generate_docx.py
 ```
 
-Затем откройте http://localhost:8080
+## ATS checklist
 
-## Как скачать резюме
+- Roles: Android Developer, Android Engineer, Mobile Developer (Android)  
+- Keywords: Kotlin, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Flow, Retrofit, Room, Dagger Hilt, …  
+- Bullets: action verb + tech + metric  
+- 1 page for HH upload (`resume.docx` or ATS PDF)
 
-На сайте:
+## Contacts
 
-1. **Краткое CV (PDF)** — компактная версия на **1 лист (до 2 страниц)**.  
-   В диалоге печати выберите «Сохранить как PDF».
-2. **Полное CV (PDF)** — полная версия сайта через печать браузера.
-3. **Markdown** — ATS-версия из `resume-data.js`.
-
-Прямые файлы в репозитории:
-
-- [`resume.md`](./resume.md) — полная текстовая версия для HH/ATS
-- Краткий текст правится в блоке `short` внутри `resume-data.js`
-
-## Как править контент
-
-1. Откройте **`resume-data.js`** — контакты, опыт, навыки, проекты.  
-   Краткое PDF правится в объекте **`short`**.
-2. Скопируйте полный текст в **`resume.md`** (чтобы файл в репо совпадал с сайтом).
-3. Обновите страницу в браузере.
-
-Чеклист качества — в `settings_resume.md`.
-
-## GitHub Pages
-
-1. Settings → Pages  
-2. Source: Deploy from a branch  
-3. Branch: `main`, folder `/`  
-4. Сайт: `https://patotski-as.github.io/cv/`
-
-## Контакты
-
-- Email: [7906241@gmail.com](mailto:7906241@gmail.com)
-- GitHub: [Patotski-AS](https://github.com/Patotski-AS)
-- LinkedIn: [andrey-pototskiy](https://www.linkedin.com/in/andrey-pototskiy-7a04721bb)
+- Email: 7906241@gmail.com  
+- GitHub: https://github.com/Patotski-AS  
+- LinkedIn: https://www.linkedin.com/in/andrey-pototskiy-7a04721bb  

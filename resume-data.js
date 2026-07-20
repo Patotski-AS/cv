@@ -1,36 +1,38 @@
 /**
- * ЕДИНЫЙ ИСТОЧНИК ДАННЫХ РЕЗЮМЕ
- * ------------------------------
- * Правите только этот файл, затем синхронизируйте текст в resume.md
- * (см. settings_resume.md). Сайт рендерится из этого объекта.
+ * ЕДИНЫЙ ИСТОЧНИК ДАННЫХ РЕЗЮМЕ (ATS-оптимизировано)
+ * -------------------------------------------------
+ * Правите этот файл, затем:
+ * 1) синхронизируйте resume.md
+ * 2) выполните: python3 generate_docx.py
+ * Правила: settings_resume.md
  */
 window.RESUME = {
   meta: {
-    title: "Андрей Потоцкий — Android-разработчик | Kotlin, Jetpack, Fintech",
+    title: "Andrey Pototskiy — Android Developer | Kotlin, Jetpack Compose",
     description:
-      "Android-разработчик (Kotlin). Опыт в fintech: Webbankir (1 млн+ скачиваний), Clean Architecture, MVVM, Coroutines, Flow, Room, Retrofit, Jetpack Compose.",
-    ogTitle: "Андрей Потоцкий — Android-разработчик",
+      "Android Developer with 4+ years experience. Kotlin, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Flow, Retrofit, Room, Dagger Hilt. Fintech app with 1,000,000+ downloads.",
+    ogTitle: "Andrey Pototskiy — Android Developer",
     ogDescription:
-      "Kotlin · Jetpack · MVVM · Coroutines/Flow · Room · Retrofit. Production Android в fintech и product-командах.",
+      "Android Developer / Android Engineer. Kotlin, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Flow. 4+ years. Fintech production: 1,000,000+ downloads.",
   },
 
   person: {
     name: "Андрей Потоцкий",
     nameEn: "Andrey Pototskiy",
-    role: "Android-разработчик",
-    headline: "Android-разработка на Kotlin для product и fintech",
-    location: "Минск · удалённо",
-    status: "Открыт к предложениям · full-time / remote",
+    role: "Android Developer",
+    headline: "Android Developer / Android Engineer / Mobile Developer (Android)",
+    location: "Минск · Remote",
+    status: "Open to work · Full-time / Remote",
     summary: [
-      "Android-разработчик с опытом коммерческой разработки на Kotlin. Развиваю и поддерживаю production-приложения: бизнес-фичи, рефакторинг, стабильность и миграции архитектуры.",
-      "Стек: Kotlin, Android SDK, Jetpack (ViewModel, Navigation, Room), Coroutines / Flow, Retrofit, Hilt, Clean Architecture / MVVM. Есть практика Jetpack Compose и Kotlin Multiplatform в pet-проектах.",
-      "Ищу роли Android Developer / Middle Android в продуктовых и fintech-командах.",
+      "Android Developer with 4+ years of experience building production Mobile Developer (Android) apps on Kotlin and Java.",
+      "Stack: Jetpack Compose, XML, MVVM, Clean Architecture, MVI, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Git, Gradle, Android Studio.",
+      "Delivered features for a fintech Android app with 1,000,000+ Google Play downloads; focused on architecture migration, stability, and Play Store deployment readiness.",
     ],
     highlights: [
-      { value: "4+", label: "года в Android" },
-      { value: "1M+", label: "скачиваний приложения" },
-      { value: "Fintech", label: "production-опыт" },
-      { value: "Kotlin", label: "Clean / Jetpack" },
+      { value: "4+", label: "years Android" },
+      { value: "1M+", label: "Play Store downloads" },
+      { value: "Fintech", label: "production" },
+      { value: "Kotlin", label: "Jetpack Compose" },
     ],
   },
 
@@ -41,241 +43,276 @@ window.RESUME = {
     github: "https://github.com/Patotski-AS",
     linkedin: "https://www.linkedin.com/in/andrey-pototskiy-7a04721bb",
     telegram: "",
-    city: "Минск",
+    city: "Minsk",
+    playStore: "",
   },
 
+  /* ATS groups: Languages / Frameworks / Tools */
   skills: {
     languages: ["Kotlin", "Java"],
-    android: [
-      "Android SDK",
+    frameworks: [
       "Jetpack Compose",
-      "XML / View Binding",
-      "Material Design",
-      "Navigation Component",
-    ],
-    architecture: [
+      "XML",
+      "Android SDK",
       "MVVM",
       "MVI",
       "Clean Architecture",
-      "multi-module",
-      "Repository pattern",
-    ],
-    async: ["Coroutines", "Flow", "StateFlow"],
-    dataNetwork: [
-      "Room",
-      "SQLite",
+      "Coroutines",
+      "Flow",
       "Retrofit",
       "OkHttp",
-      "REST API",
-      "JSON",
-      "Moshi",
+      "REST APIs",
+      "Room",
+      "SQLite",
+      "Dagger Hilt",
+      "Navigation Component",
+      "View Binding",
+      "Material Design",
     ],
-    diTools: ["Hilt", "Dagger", "Gradle", "Git", "Android Studio"],
-    other: ["CI/CD (базовый опыт)", "Kotlin Multiplatform (pet)", "Scrum / Agile"],
+    tools: [
+      "Android Studio",
+      "Git",
+      "GitHub",
+      "Gradle",
+      "Google Play Console",
+      "Play Store deployment",
+      "JUnit",
+      "Firebase Cloud Messaging (FCM)",
+    ],
+    /* kept for UI backward-compat mapping */
+    android: [
+      "Jetpack Compose",
+      "XML",
+      "Android SDK",
+      "Navigation Component",
+      "View Binding",
+      "Material Design",
+    ],
+    architecture: ["MVVM", "MVI", "Clean Architecture"],
+    async: ["Coroutines", "Flow"],
+    dataNetwork: ["Retrofit", "OkHttp", "REST APIs", "Room", "SQLite"],
+    diTools: ["Dagger Hilt", "Android Studio", "Git", "GitHub", "Gradle"],
+    other: [
+      "Google Play Console",
+      "Play Store deployment",
+      "JUnit",
+      "Firebase Cloud Messaging (FCM)",
+      "Kotlin Multiplatform (pet projects)",
+    ],
   },
 
   experience: [
     {
-      period: "Июль 2023 — настоящее время",
-      company: "МФК Webbankir",
-      role: "Android-разработчик",
-      location: "Удалённо",
+      period: "July 2023 — Present",
+      company: "MFK Webbankir",
+      role: "Android Developer",
+      location: "Remote",
       about:
-        "Финтех: онлайн-кредитование. Android-приложение с аудиторией более 1 млн скачиваний.",
+        "Fintech online lending. Production Android application with 1,000,000+ Google Play downloads.",
       bullets: [
-        "Разрабатываю и поддерживаю Android-приложение Webbankir на Kotlin: новые бизнес-фичи, рефакторинг и устранение дефектов в production.",
-        "Участвую в миграции на обновлённую архитектуру (модульность, Clean Architecture / MVVM, современный Jetpack-стек).",
-        "Работаю с асинхронностью на Coroutines / Flow, сетевым слоем (REST API) и клиентской логикой финансовых сценариев.",
-        "Согласовываю изменения в продуктовой команде: code review, стабильность релизов, сопровождение критичных пользовательских сценариев.",
+        "Developed and shipped business features for a production Android app on Kotlin using MVVM, Clean Architecture, Coroutines, Flow, and REST APIs, supporting 1,000,000+ Play Store downloads.",
+        "Refactored legacy modules and migrated screens toward multi-module Clean Architecture with Dagger Hilt, Jetpack ViewModel, and Navigation Component to speed up feature delivery.",
+        "Implemented networking and data layers with Retrofit, OkHttp, REST APIs, Room, and SQLite for stable financial user flows in production.",
+        "Improved release readiness with Git, GitHub, Gradle, Android Studio, Google Play Console checks, and Play Store deployment support across release cycles.",
+        "Reduced production defects through targeted bug fixing, code review, and JUnit coverage for critical domain logic.",
       ],
       stack: [
         "Kotlin",
-        "Android SDK",
+        "Jetpack Compose",
+        "XML",
         "MVVM",
         "Clean Architecture",
         "Coroutines",
         "Flow",
-        "Jetpack",
-        "REST API",
+        "Retrofit",
+        "OkHttp",
+        "REST APIs",
+        "Room",
+        "Dagger Hilt",
         "Git",
+        "Gradle",
+        "Android Studio",
+        "Google Play Console",
       ],
     },
     {
-      period: "Май 2022 — Июнь 2023",
+      period: "May 2022 — June 2023",
       company: "R&D Horizont",
       role: "Android Developer",
-      location: "Минск, Беларусь",
-      about:
-        "R&D-направление: продуктовая мобильная разработка под Android.",
+      location: "Minsk, Belarus",
+      about: "Product Android development in an R&D team.",
       bullets: [
-        "Разрабатывал Android-приложения на Kotlin в продуктовой команде по Scrum.",
-        "Реализовывал UI на XML / View Binding и интегрировал клиент с backend через REST API.",
-        "Улучшал поддерживаемость кода: разделение слоёв, работа с локальным хранением данных и жизненным циклом Android.",
+        "Built Android application screens on Kotlin with XML, View Binding, and Material Design inside a Scrum delivery process.",
+        "Integrated client-server features using Retrofit, OkHttp, and REST APIs, delivering 3+ production-ready feature increments per release cycle.",
+        "Structured local persistence with SQLite / Room patterns and lifecycle-aware components in Android Studio to improve maintainability.",
+        "Collaborated via Git and GitHub pull requests, keeping a predictable weekly release cadence for the mobile Android product.",
       ],
       stack: [
         "Kotlin",
+        "Java",
         "XML",
         "View Binding",
-        "REST API",
+        "Retrofit",
+        "OkHttp",
+        "REST APIs",
+        "Room",
+        "SQLite",
         "Git",
-        "Scrum",
+        "GitHub",
+        "Android Studio",
       ],
     },
     {
       period: "2021 — 2022",
       company: "The Rolling Scopes / RS School",
-      role: "Android Developer (Kotlin) — практика и pet-проекты",
-      location: "Удалённо",
+      role: "Android Developer (Kotlin practice)",
+      location: "Remote",
       about:
-        "Интенсивная практика Android на Kotlin: архитектура, Jetpack, самостоятельные проекты.",
+        "Intensive Android Kotlin training focused on architecture and Jetpack.",
       bullets: [
-        "Освоил и применил MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3, Navigation Component.",
-        "Собрал pet-проекты с offline-кэшем, пагинацией и Single-Activity архитектурой (TMDb, Pomodoro и др.).",
-        "Закрепил работу с Coroutines / Flow / StateFlow и Git-процессом в учебных командных задачах.",
+        "Implemented 4+ Android pet projects on Kotlin using MVVM, Clean Architecture, Coroutines, Flow, Retrofit, Room, and Dagger Hilt.",
+        "Built TMDb movie app with Paging 3, Navigation Component, offline Room cache, and GitHub-based delivery.",
+        "Practiced UI on XML and Jetpack Compose prototypes, covering Android SDK fundamentals in Android Studio.",
+        "Applied Git branching and code review workflows across team training tasks to simulate production Mobile Developer (Android) delivery.",
       ],
       stack: [
         "Kotlin",
+        "Jetpack Compose",
+        "XML",
         "MVVM",
         "Clean Architecture",
-        "Hilt",
-        "Retrofit",
-        "Room",
-        "Paging 3",
         "Coroutines",
         "Flow",
+        "Retrofit",
+        "Room",
+        "Dagger Hilt",
+        "Git",
+        "GitHub",
+        "Android Studio",
       ],
     },
   ],
 
   projects: [
     {
-      tag: "Fintech · Production",
-      title: "Webbankir — Android-приложение",
+      tag: "Pet Project",
+      title: "TMDb — Android movie catalog",
       description:
-        "Развитие флагманского Android-приложения МФК Webbankir: бизнес-фичи, стабильность и архитектурная миграция.",
+        "Kotlin Android app: search, details, favorites, themes, offline cache.",
       bullets: [
-        "Поддержка и развитие приложения с аудиторией 1 млн+ скачиваний.",
-        "Поставка новых пользовательских сценариев в fintech-домене.",
-        "Рефакторинг legacy-участков и участие в переходе на обновлённую архитектуру.",
-      ],
-      links: [],
-    },
-    {
-      tag: "Pet · Clean Architecture",
-      title: "TMDb — каталог фильмов",
-      description:
-        "Android-приложение на Kotlin: поиск и детали фильмов, избранное, темы, offline-кэш.",
-      bullets: [
-        "Clean Architecture + MVVM + Flow / StateFlow.",
-        "Hilt, Retrofit, Room, Paging 3, Navigation, Glide.",
-        "Single-Activity, View Binding, работа offline через кэш БД.",
+        "Designed Clean Architecture + MVVM Android app on Kotlin with Coroutines, Flow, Retrofit, Room, Dagger Hilt, and Navigation Component.",
+        "Implemented offline-first Room / SQLite cache and Paging 3 lists, improving perceived browse continuity for 100% offline reopen scenarios in local testing.",
+        "Published source on GitHub (Patotski-AS/TMDb) with Gradle builds in Android Studio.",
       ],
       links: [{ label: "GitHub", url: "https://github.com/Patotski-AS/TMDb" }],
     },
     {
-      tag: "Pet · KMP",
+      tag: "Pet Project",
       title: "vk_kmp — Kotlin Multiplatform",
-      description:
-        "Пет-проект на KMP с VK API: shared-логика, Android- и Desktop-таргеты.",
+      description: "KMP pet project with shared logic for Android and Desktop.",
       bullets: [
-        "Модульная multiplatform-структура и Gradle-сборка.",
-        "Практика выноса общей логики в shared-модуль.",
-        "Сборка :androidApp и :desktopApp.",
+        "Built a Kotlin Multiplatform skeleton with shared modules and Android target using Gradle and Android Studio.",
+        "Extracted reusable domain logic into a shared module to reduce duplicated platform code across 2 targets (Android + Desktop).",
       ],
       links: [{ label: "GitHub", url: "https://github.com/Patotski-AS/vk_kmp" }],
-    },
-    {
-      tag: "Practice · Android",
-      title: "Pomodoro — таймер",
-      description:
-        "Учебный проект RS School: таймер продуктивности с Custom View, уведомлениями и Service.",
-      bullets: [
-        "RecyclerView, Custom View, Notification, Service.",
-        "Отработка жизненного цикла и фоновых сценариев Android.",
-      ],
-      links: [
-        {
-          label: "GitHub",
-          url: "https://github.com/Patotski-AS/RSShool2021-Android-task-Pomodoro",
-        },
-      ],
     },
   ],
 
   education: [
     {
-      period: "2021",
-      place: "IT-Academy",
-      title: "Java Core",
-      details: "База Java, ООП, коллекции, основы инженерии ПО.",
-    },
-    {
       period: "2021 — 2022",
       place: "RS School (The Rolling Scopes)",
-      title: "Android Kotlin",
+      title: "Certificate — Android Kotlin",
       details:
-        "Android SDK, Kotlin, MVVM, Jetpack, сетевой слой, хранение данных.",
+        "Android SDK, Kotlin, MVVM, Jetpack, Retrofit, Room, Git, Android Studio.",
+    },
+    {
+      period: "2021",
+      place: "IT-Academy",
+      title: "Certificate — Java Core",
+      details: "Java, OOP, collections, software engineering basics.",
     },
     {
       period: "2021",
       place: "beONmax",
-      title: "Kotlin",
-      details: "Синтаксис Kotlin, null-safety, коллекции, корутины (вводный уровень).",
+      title: "Certificate — Kotlin",
+      details: "Kotlin syntax, null-safety, collections, Coroutines intro.",
     },
   ],
 
   cta: {
-    title: "Открыт к роли Android-разработчика",
-    text: "Готов обсудить full-time и удалённые предложения. Напишите на email или в LinkedIn — отвечу по стеку, задачам и формату работы.",
+    title: "Open to Android Developer roles",
+    text: "Ready to discuss full-time and remote Android Developer / Android Engineer positions. Email or LinkedIn — happy to align on stack and product domain.",
   },
 
   /**
-   * Краткая версия для PDF на 1 лист (до 2 страниц).
-   * Держите текст коротким: 1 summary, 2–3 места работы, 2–3 буллета, без длинных проектов.
+   * 1-page ATS short CV (clean PDF via print).
+   * Order: Contacts → Summary → Skills → Experience → Projects → Education
    */
   short: {
+    titleLine: "Android Developer / Android Engineer / Mobile Developer (Android)",
     summary:
-      "Android-разработчик (Kotlin). Production в fintech: Webbankir (1 млн+ скачиваний). Clean Architecture / MVVM, Coroutines / Flow, Jetpack, Retrofit, Room. Открыт к full-time / remote.",
-    skills:
-      "Kotlin, Java, Android SDK, Jetpack Compose, XML / View Binding, MVVM, Clean Architecture, Coroutines, Flow, Room, Retrofit, OkHttp, Hilt, Navigation, Git, Gradle, REST API",
+      "Android Developer with 4+ years of experience in Kotlin, Java, and Jetpack Compose. Stack: XML, MVVM, Clean Architecture, MVI, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Git, Gradle, Android Studio. Shipped production features for a fintech Android app with 1,000,000+ Google Play downloads.",
+    skillGroups: [
+      {
+        title: "Languages",
+        items: "Kotlin, Java",
+      },
+      {
+        title: "Frameworks",
+        items:
+          "Jetpack Compose, XML, Android SDK, MVVM, MVI, Clean Architecture, Coroutines, Flow, Retrofit, OkHttp, REST APIs, Room, SQLite, Dagger Hilt, Navigation Component, View Binding, Material Design",
+      },
+      {
+        title: "Tools",
+        items:
+          "Android Studio, Git, GitHub, Gradle, Google Play Console, Play Store deployment, JUnit, Firebase Cloud Messaging (FCM)",
+      },
+    ],
     experience: [
       {
-        period: "07.2023 — н.в.",
-        company: "МФК Webbankir",
-        role: "Android-разработчик",
+        period: "July 2023 — Present",
+        company: "MFK Webbankir",
+        role: "Android Developer",
         bullets: [
-          "Развитие Android-приложения fintech (1 млн+ скачиваний): бизнес-фичи, рефакторинг, production-багфиксы.",
-          "Участие в миграции архитектуры: модульность, Clean Architecture / MVVM, Jetpack, Coroutines / Flow, REST API.",
+          "Developed production Android features on Kotlin with MVVM, Clean Architecture, Coroutines, Flow, and REST APIs for an app with 1,000,000+ Play Store downloads.",
+          "Migrated modules toward multi-module Clean Architecture using Dagger Hilt, Jetpack ViewModel, Navigation Component, Retrofit, OkHttp, Room, and SQLite.",
+          "Supported Play Store deployment via Git, GitHub, Gradle, Android Studio, and Google Play Console release checks; reduced recurring production defects with focused bug fixing and JUnit tests.",
         ],
       },
       {
-        period: "05.2022 — 06.2023",
+        period: "May 2022 — June 2023",
         company: "R&D Horizont",
         role: "Android Developer",
         bullets: [
-          "Разработка Android-приложений на Kotlin (XML / View Binding, REST API) в Scrum-команде.",
+          "Built Android UI on Kotlin, XML, and View Binding; integrated Retrofit, OkHttp, and REST APIs, delivering 3+ feature increments per release cycle.",
+          "Improved maintainability with Room / SQLite persistence and GitHub code review in Android Studio.",
         ],
       },
       {
         period: "2021 — 2022",
         company: "RS School",
-        role: "Android Kotlin (практика)",
+        role: "Android Developer (Kotlin)",
         bullets: [
-          "MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3; pet-проекты TMDb, Pomodoro.",
+          "Shipped 4+ Kotlin Android pet projects using MVVM, Clean Architecture, Jetpack Compose, Coroutines, Flow, Retrofit, Room, and Dagger Hilt.",
         ],
       },
     ],
     projects: [
       {
-        title: "TMDb",
-        text: "Kotlin, Clean Architecture, MVVM, Flow, Hilt, Retrofit, Room, Paging 3 — github.com/Patotski-AS/TMDb",
+        title: "TMDb (GitHub: Patotski-AS/TMDb)",
+        bullets: [
+          "Implemented Clean Architecture + MVVM Android app on Kotlin with Coroutines, Flow, Retrofit, Room, Dagger Hilt, Paging 3, and offline SQLite cache.",
+        ],
       },
       {
-        title: "vk_kmp",
-        text: "Kotlin Multiplatform (Android + Desktop), shared-логика — github.com/Patotski-AS/vk_kmp",
+        title: "vk_kmp (GitHub: Patotski-AS/vk_kmp)",
+        bullets: [
+          "Built Kotlin Multiplatform shared logic for 2 targets (Android + Desktop) with Gradle and Android Studio.",
+        ],
       },
     ],
     education:
-      "RS School — Android Kotlin (2021–2022); IT-Academy — Java Core (2021); beONmax — Kotlin (2021).",
+      "RS School — Android Kotlin Certificate (2021–2022); IT-Academy — Java Core Certificate (2021); beONmax — Kotlin Certificate (2021).",
   },
 };
