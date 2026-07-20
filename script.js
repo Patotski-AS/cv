@@ -53,20 +53,20 @@
         type: "button",
         className: "btn btn-primary",
         id: "btn-print-short",
-        text: "ATS PDF (1 page)",
-        title: "Clean 1-page ATS resume",
+        text: "ATS PDF (1 стр.)",
+        title: "Чистое резюме на 1 страницу для HH/ATS",
       }),
       el("a", {
         href: "resume.docx",
         className: "btn btn-ghost",
         download: "Andrey_Pototskiy_Android_Developer.docx",
-        text: "Download DOCX",
+        text: "Скачать DOCX",
       }),
       el("button", {
         type: "button",
         className: "btn btn-ghost",
         id: "btn-print",
-        text: "Full PDF",
+        text: "Полное PDF",
       }),
       el("button", {
         type: "button",
@@ -159,9 +159,9 @@
 
   function renderSkills(root) {
     const groups = [
-      { title: "Languages", items: data.skills.languages },
-      { title: "Frameworks", items: data.skills.frameworks || data.skills.android },
-      { title: "Tools", items: data.skills.tools || data.skills.diTools },
+      { title: "Языки", items: data.skills.languages },
+      { title: "Фреймворки", items: data.skills.frameworks || data.skills.android },
+      { title: "Инструменты", items: data.skills.tools || data.skills.diTools },
     ];
 
     root.appendChild(
@@ -293,20 +293,20 @@
               type: "button",
               className: "btn btn-primary btn-lg",
               id: "btn-print-short-bottom",
-              text: "ATS PDF (1 page)",
-              title: "Clean 1-page ATS resume",
+              text: "ATS PDF (1 стр.)",
+              title: "Чистое резюме на 1 страницу для HH/ATS",
             }),
             el("a", {
               href: "resume.docx",
               className: "btn btn-ghost btn-lg",
               download: "Andrey_Pototskiy_Android_Developer.docx",
-              text: "Download DOCX",
+              text: "Скачать DOCX",
             }),
             el("button", {
               type: "button",
               className: "btn btn-ghost btn-lg",
               id: "btn-print-bottom",
-              text: "Full PDF",
+              text: "Полное PDF",
             }),
             el("button", {
               type: "button",
@@ -314,7 +314,7 @@
               id: "btn-md-bottom",
               text: "Markdown",
             }),
-            linkButton(`mailto:${contacts.email}`, "Email", "btn btn-ghost btn-lg"),
+            linkButton(`mailto:${contacts.email}`, "Написать на email", "btn btn-ghost btn-lg"),
           ]),
           el(
             "div",
@@ -399,21 +399,21 @@
         el("p", { className: "short-cv__contacts", text: contactParts.join(" | ") }),
         el("p", {
           className: "short-cv__contacts",
-          text: `${contacts.city} | Remote`,
+          text: `${contacts.city} | удалённо`,
         }),
       ]),
       el("section", null, [
-        el("h2", { text: "Professional Summary" }),
+        el("h2", { text: "О себе" }),
         el("p", { text: short.summary }),
       ]),
       el("section", null, [
-        el("h2", { text: "Skills" }),
+        el("h2", { text: "Навыки" }),
         ...(short.skillGroups || []).map((g) =>
           el("p", { html: `<strong>${g.title}:</strong> ${g.items}` })
         ),
       ]),
       el("section", null, [
-        el("h2", { text: "Work Experience" }),
+        el("h2", { text: "Опыт работы" }),
         ...short.experience.map((job) =>
           el("div", { className: "short-cv__job" }, [
             el("p", {
@@ -430,7 +430,7 @@
         ),
       ]),
       el("section", null, [
-        el("h2", { text: "Projects" }),
+        el("h2", { text: "Проекты" }),
         ...short.projects.map((p) =>
           el("div", { className: "short-cv__job" }, [
             el("p", { className: "short-cv__job-title", text: p.title }),
@@ -443,7 +443,7 @@
         ),
       ]),
       el("section", null, [
-        el("h2", { text: "Education & Certificates" }),
+        el("h2", { text: "Образование и сертификаты" }),
         el("p", { text: short.education }),
       ])
     );
