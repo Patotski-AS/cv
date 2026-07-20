@@ -19,16 +19,31 @@
 
 Сборка не нужна.
 
-```bash
-# вариант 1 — просто открыть файл
-open index.html   # macOS
-xdg-open index.html   # Linux
+### Самый простой способ (Windows / macOS / Linux)
 
-# вариант 2 — локальный сервер (рекомендуется)
+Откройте `index.html` двойным кликом или перетащите файл в Chrome / Edge / Firefox.
+
+### Локальный сервер (по желанию)
+
+**Windows (PowerShell):**
+
+```powershell
+# если установлен Python Launcher:
+py -m http.server 8080
+
+# или:
+python -m http.server 8080
+```
+
+Если пишет `Python was not found` — Python не установлен. Тогда просто откройте `index.html` в браузере (сервер не обязателен) или поставьте Python с https://www.python.org/downloads/ и отметьте **Add python.exe to PATH**.
+
+**macOS / Linux:**
+
+```bash
 python3 -m http.server 8080
 ```
 
-Откройте http://localhost:8080
+Затем откройте http://localhost:8080
 
 ## Как скачать резюме
 
