@@ -1,89 +1,27 @@
 <!DOCTYPE html>
-<html lang="ru" class="dark">
+<html lang="ru">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Андрей Потоцкий — Android-разработчик</title>
-  <meta name="description" content="Андрей Потоцкий. Android-разработчик. Kotlin, Clean Architecture, Jetpack, fintech. Webbankir, production-приложения." />
-  <meta property="og:title" content="Андрей Потоцкий — Android-разработчик" />
-  <meta property="og:description" content="Android-разработчик. Kotlin, Clean Architecture, Coroutines / Flow, Jetpack. Fintech и product-разработка." />
+  <title>Андрей Потоцкий — Android-разработчик | Kotlin, Jetpack, Fintech</title>
+  <meta name="description" content="Android-разработчик (Kotlin). Опыт в fintech: Webbankir (1 млн+ скачиваний), Clean Architecture, MVVM, Coroutines, Flow, Room, Retrofit, Jetpack Compose." />
+  <meta name="author" content="Андрей Потоцкий" />
+  <meta name="robots" content="index,follow" />
+
   <meta property="og:type" content="website" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace']
-          },
-          colors: {
-            bg: '#111114',
-            panel: '#1b1b20',
-            panel2: '#222229',
-            border: '#333340',
-            text: '#f0f0f4',
-            body: '#c8c8d2',
-            muted: '#a1a1af',
-            dim: '#7d7d8b',
-            accent: '#c7bfff',
-            accent2: '#8e7fff'
-          },
-          boxShadow: {
-            soft: '0 18px 70px rgba(0,0,0,.28)'
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    html { scroll-behavior: smooth; }
-    body {
-      background: #111114;
-      color: #f0f0f4;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-    .grid-bg {
-      background-image:
-        radial-gradient(circle at 1px 1px, rgba(199,191,255,.075) 1px, transparent 0),
-        radial-gradient(circle at 50% 0%, rgba(142,127,255,.14), transparent 32rem);
-      background-size: 32px 32px, auto;
-    }
-    .card {
-      background: rgba(27,27,32,.78);
-      border: 1px solid #333340;
-      box-shadow: 0 18px 70px rgba(0,0,0,.22);
-      backdrop-filter: blur(12px);
-    }
-    .section-title::after {
-      content: '';
-      display: block;
-      height: 1px;
-      flex: 1;
-      background: #333340;
-      margin-left: 1rem;
-    }
-    .prose p { color: #c8c8d2; line-height: 1.75; }
-    .prose li { color: #c8c8d2; line-height: 1.65; }
-    .case-card p { color: #c8c8d2; line-height: 1.65; }
-    .case-card li { color: #c8c8d2; line-height: 1.55; }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity .55s ease, transform .55s ease;
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-    }
-  </style>
+  <meta property="og:title" content="Андрей Потоцкий — Android-разработчик" />
+  <meta property="og:description" content="Kotlin · Jetpack · MVVM · Coroutines/Flow · Room · Retrofit. Production Android в fintech и product-командах." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Андрей Потоцкий — Android-разработчик" />
+  <meta name="twitter:description" content="Kotlin · Jetpack · MVVM · Coroutines/Flow · Room · Retrofit. Production Android в fintech." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -91,279 +29,69 @@
     "name": "Андрей Потоцкий",
     "alternateName": "Andrey Pototskiy",
     "jobTitle": "Android Developer",
+    "email": "mailto:7906241@gmail.com",
+    "telephone": "+375297906241",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Минск",
       "addressCountry": "BY"
     },
-    "knowsAbout": ["Android", "Kotlin", "Clean Architecture", "Jetpack", "Fintech"],
-    "email": "mailto:7906241@gmail.com",
-    "telephone": "+375297906241",
     "url": "https://github.com/Patotski-AS",
     "sameAs": [
       "https://github.com/Patotski-AS",
       "https://www.linkedin.com/in/andrey-pototskiy-7a04721bb"
+    ],
+    "knowsAbout": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "MVVM",
+      "Clean Architecture",
+      "Coroutines",
+      "Room",
+      "Retrofit",
+      "Fintech"
     ]
   }
   </script>
 </head>
-<body class="bg-bg text-text selection:bg-accent2/40">
-  <nav class="fixed top-0 z-50 w-full border-b border-border bg-bg/82 backdrop-blur-xl">
-    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8">
-      <a href="#top" class="font-mono text-xs font-semibold uppercase tracking-[.22em] text-text">Андрей Потоцкий</a>
-      <div class="hidden items-center gap-7 md:flex">
-        <a href="#about" class="font-mono text-xs text-muted transition hover:text-accent">Обо мне</a>
-        <a href="#experience" class="font-mono text-xs text-muted transition hover:text-accent">Опыт</a>
-        <a href="#cases" class="font-mono text-xs text-muted transition hover:text-accent">Кейсы</a>
-        <a href="#stack" class="font-mono text-xs text-muted transition hover:text-accent">Стек</a>
+<body>
+  <a class="skip-link" href="#app">Перейти к содержимому</a>
+
+  <nav class="site-nav no-print" aria-label="Основная навигация">
+    <div class="container site-nav__inner">
+      <a href="#top" class="brand" id="brand-name">Андрей Потоцкий</a>
+      <div class="nav-links">
+        <a href="#about">О себе</a>
+        <a href="#skills">Навыки</a>
+        <a href="#experience">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#education">Образование</a>
+        <a href="#contacts">Контакты</a>
       </div>
-      <a href="mailto:7906241@gmail.com" class="rounded-full bg-accent px-4 py-2 font-mono text-xs font-semibold text-[#1b1738] transition hover:-translate-y-0.5 hover:bg-white">Связаться</a>
+      <div class="nav-actions download-bar">
+        <button type="button" class="btn btn-ghost" id="nav-md">Markdown</button>
+        <button type="button" class="btn btn-primary" id="nav-print">PDF</button>
+      </div>
     </div>
   </nav>
 
-  <main id="top" class="grid-bg pt-28">
-    <section class="mx-auto max-w-6xl px-5 pb-16 md:px-8 md:pb-24">
-      <div class="card relative overflow-hidden rounded-3xl p-7 md:p-12 reveal">
-        <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-accent2/20 blur-3xl"></div>
-        <div class="relative max-w-4xl">
-          <p class="mb-5 font-mono text-xs font-semibold uppercase tracking-[.28em] text-accent">Android Developer · Минск · удалённо</p>
-          <h1 class="mb-4 text-4xl font-extrabold tracking-tight text-text md:text-6xl">Андрей Потоцкий</h1>
-          <p class="mb-7 text-2xl font-semibold leading-snug text-text md:text-3xl">Разработка Android-приложений на Kotlin</p>
-          <p class="max-w-3xl text-lg leading-8 text-body md:text-xl md:leading-9">Делаю production-фичи, поддерживаю и развиваю мобильные приложения: архитектура, сетевой слой, UI и стабильные релизы в fintech и product-командах.</p>
-          <div class="mt-9 flex flex-wrap gap-3">
-            <a href="mailto:7906241@gmail.com" class="rounded-full bg-panel2 px-5 py-3 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738]">Email</a>
-            <a href="https://github.com/Patotski-AS" target="_blank" rel="noreferrer" class="rounded-full bg-panel2 px-5 py-3 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738]">GitHub</a>
-            <a href="https://www.linkedin.com/in/andrey-pototskiy-7a04721bb" target="_blank" rel="noreferrer" class="rounded-full bg-panel2 px-5 py-3 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738]">LinkedIn</a>
-            <a href="tel:+375297906241" class="rounded-full bg-panel2 px-5 py-3 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738]">+375 29 790-62-41</a>
-          </div>
-        </div>
+  <main id="app" class="grid-bg" aria-live="polite">
+    <noscript>
+      <div class="container section" style="padding-top:6rem">
+        <h1>Андрей Потоцкий — Android-разработчик</h1>
+        <p>Для полного просмотра включите JavaScript. ATS-версия доступна в файле <a href="resume.md">resume.md</a>.</p>
+        <p>Email: <a href="mailto:7906241@gmail.com">7906241@gmail.com</a> · GitHub: <a href="https://github.com/Patotski-AS">Patotski-AS</a></p>
       </div>
-    </section>
-
-    <section class="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-5 pb-16 md:grid-cols-4 md:px-8 md:pb-24">
-      <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-        <div class="mb-2 text-4xl font-extrabold text-accent">4+</div>
-        <div class="font-mono text-xs uppercase leading-5 tracking-wider text-muted">года в Android</div>
-      </div>
-      <div class="reveal rounded-2xl border border-border bg-panel/75 p-6" style="transition-delay:.06s">
-        <div class="mb-2 text-4xl font-extrabold text-accent">1M+</div>
-        <div class="font-mono text-xs uppercase leading-5 tracking-wider text-muted">скачиваний приложения</div>
-      </div>
-      <div class="reveal rounded-2xl border border-border bg-panel/75 p-6" style="transition-delay:.12s">
-        <div class="mb-2 text-4xl font-extrabold text-accent">fintech</div>
-        <div class="font-mono text-xs uppercase leading-5 tracking-wider text-muted">продуктовая разработка</div>
-      </div>
-      <div class="reveal rounded-2xl border border-border bg-panel/75 p-6" style="transition-delay:.18s">
-        <div class="mb-2 text-4xl font-extrabold text-accent">Kotlin</div>
-        <div class="font-mono text-xs uppercase leading-5 tracking-wider text-muted">Clean / Jetpack</div>
-      </div>
-    </section>
-
-    <section id="about" class="mx-auto max-w-6xl px-5 pb-16 md:px-8 md:pb-24">
-      <div class="section-title mb-8 flex items-center"><h2 class="text-3xl font-bold tracking-tight">Кто я</h2></div>
-      <div class="grid gap-8 md:grid-cols-[1.15fr_.85fr]">
-        <div class="prose reveal space-y-5 text-lg">
-          <p>Android-разработчик с опытом в fintech и product-командах. Работаю с Kotlin, современным Jetpack-стеком и архитектурой, которая выдерживает рост фич и команды.</p>
-          <p>Сильная сторона — доводить задачи до production: новые бизнес-сценарии, рефакторинг legacy, стабилизация и участие в архитектурных миграциях.</p>
-          <p>Открыт к интересным Android / KMP-проектам и удалённой работе.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Основные направления</h3>
-          <ul class="space-y-3 text-body">
-            <li>— Android-приложения на Kotlin</li>
-            <li>— Clean Architecture / MVVM / MVI</li>
-            <li>— бизнес-фичи в fintech</li>
-            <li>— рефакторинг и миграции архитектуры</li>
-            <li>— сеть, кэш, offline-сценарии</li>
-            <li>— Jetpack Compose и View-система</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="mx-auto max-w-6xl px-5 pb-16 md:px-8 md:pb-24">
-      <div class="section-title mb-10 flex items-center"><h2 class="text-3xl font-bold tracking-tight">Профессиональный путь</h2></div>
-      <div class="space-y-6">
-        <article class="card reveal rounded-2xl p-6 md:p-8">
-          <div class="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Июл 2023 — настоящее время</div>
-          <h3 class="mb-2 text-2xl font-bold">МФК Webbankir</h3>
-          <p class="mb-6 text-body leading-7">Финтех-компания в сегменте онлайн-кредитования. Android-приложение с аудиторией 1 млн+ скачиваний.</p>
-          <div class="rounded-xl border border-border bg-bg/40 p-5">
-            <h4 class="mb-2 font-semibold text-text">Android-разработчик</h4>
-            <ul class="grid gap-2 text-sm text-body md:grid-cols-2">
-              <li>— поддержка и развитие приложения</li>
-              <li>— реализация новых бизнес-фичей</li>
-              <li>— рефакторинг и устранение багов</li>
-              <li>— участие в миграции на новую архитектуру</li>
-              <li>— работа в продуктовой команде fintech</li>
-              <li>— Kotlin, Coroutines / Flow, Jetpack</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="card reveal rounded-2xl p-6 md:p-8">
-          <div class="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Май 2022 — Июн 2023</div>
-          <h3 class="mb-2 text-2xl font-bold">R&amp;D Horizont</h3>
-          <p class="mb-4 text-body leading-7">Минск. Android Developer в R&amp;D-направлении: продуктовая мобильная разработка на Kotlin.</p>
-          <ul class="grid gap-2 text-sm text-body md:grid-cols-2">
-            <li>— разработка Android-приложений</li>
-            <li>— UI на View Binding / XML</li>
-            <li>— интеграция с backend API</li>
-            <li>— работа в команде по Scrum</li>
-          </ul>
-        </article>
-
-        <article class="card reveal rounded-2xl p-6 md:p-8">
-          <div class="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-accent">2021 — 2022</div>
-          <h3 class="mb-2 text-2xl font-bold">The Rolling Scopes / RS School</h3>
-          <p class="mb-4 text-body leading-7">Интенсивная практика Android на Kotlin: архитектура, Jetpack-компоненты, самостоятельные pet-проекты и учебные задачи.</p>
-          <ul class="grid gap-2 text-sm text-body md:grid-cols-2">
-            <li>— MVVM, Clean Architecture, Hilt</li>
-            <li>— Retrofit, Room, Paging 3, Navigation</li>
-            <li>— Coroutines / Flow, StateFlow</li>
-            <li>— pet-проекты: TMDb, Pomodoro и др.</li>
-          </ul>
-        </article>
-
-        <article class="card reveal rounded-2xl p-6 md:p-8">
-          <div class="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Образование</div>
-          <h3 class="mb-4 text-2xl font-bold">Курсы и база</h3>
-          <div class="grid gap-4 md:grid-cols-3">
-            <div class="rounded-xl border border-border bg-bg/40 p-5">
-              <h4 class="mb-2 font-semibold text-text">IT-Academy</h4>
-              <p class="text-sm leading-6 text-body">Java Core · 2021</p>
-            </div>
-            <div class="rounded-xl border border-border bg-bg/40 p-5">
-              <h4 class="mb-2 font-semibold text-text">RS School</h4>
-              <p class="text-sm leading-6 text-body">Android Kotlin</p>
-            </div>
-            <div class="rounded-xl border border-border bg-bg/40 p-5">
-              <h4 class="mb-2 font-semibold text-text">beONmax</h4>
-              <p class="text-sm leading-6 text-body">Kotlin</p>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="cases" class="mx-auto max-w-6xl px-5 pb-16 md:px-8 md:pb-24">
-      <div class="section-title mb-10 flex items-center"><h2 class="text-3xl font-bold tracking-tight">Избранные кейсы</h2></div>
-      <div class="grid gap-6 md:grid-cols-2">
-        <article class="case-card reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <div class="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Fintech</div>
-          <h3 class="mb-3 text-2xl font-bold">Webbankir · Android</h3>
-          <p class="mb-4">Развитие флагманского Android-приложения МФК Webbankir: бизнес-фичи, стабильность и архитектурная миграция.</p>
-          <ul class="space-y-2">
-            <li>— поддержка приложения с 1 млн+ скачиваний;</li>
-            <li>— новые пользовательские сценарии;</li>
-            <li>— рефакторинг и устранение дефектов;</li>
-            <li>— участие в переходе на обновлённую архитектуру.</li>
-          </ul>
-        </article>
-
-        <article class="case-card reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <div class="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Pet Project</div>
-          <h3 class="mb-3 text-2xl font-bold">TMDb · каталог фильмов</h3>
-          <p class="mb-4">Android-приложение на Kotlin: Clean Architecture, MVVM и Flow. Поиск, детали, избранное, темы и offline-кэш.</p>
-          <ul class="space-y-2">
-            <li>— Hilt, Retrofit, Room, Paging 3;</li>
-            <li>— Navigation, View Binding, Glide;</li>
-            <li>— Coroutines / StateFlow;</li>
-            <li>— <a class="text-accent hover:underline" href="https://github.com/Patotski-AS/TMDb" target="_blank" rel="noreferrer">github.com/Patotski-AS/TMDb</a></li>
-          </ul>
-        </article>
-
-        <article class="case-card reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <div class="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-accent">KMP</div>
-          <h3 class="mb-3 text-2xl font-bold">vk_kmp · Kotlin Multiplatform</h3>
-          <p class="mb-4">Пет-проект на KMP с VK API: общая логика, Android- и desktop-таргеты, модульная структура.</p>
-          <ul class="space-y-2">
-            <li>— shared-модуль и платформенные приложения;</li>
-            <li>— сборка Android / Desktop через Gradle;</li>
-            <li>— практика multiplatform-архитектуры;</li>
-            <li>— <a class="text-accent hover:underline" href="https://github.com/Patotski-AS/vk_kmp" target="_blank" rel="noreferrer">github.com/Patotski-AS/vk_kmp</a></li>
-          </ul>
-        </article>
-
-        <article class="case-card reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <div class="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-accent">Android Practice</div>
-          <h3 class="mb-3 text-2xl font-bold">Pomodoro · таймер</h3>
-          <p class="mb-4">Учебный проект RS School: таймер продуктивности с кастомными View, уведомлениями и фоновым сервисом.</p>
-          <ul class="space-y-2">
-            <li>— RecyclerView и Custom View;</li>
-            <li>— Notification + Service;</li>
-            <li>— работа с жизненным циклом Android;</li>
-            <li>— <a class="text-accent hover:underline" href="https://github.com/Patotski-AS/RSShool2021-Android-task-Pomodoro" target="_blank" rel="noreferrer">репозиторий на GitHub</a></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="stack" class="mx-auto max-w-6xl px-5 pb-16 md:px-8 md:pb-24">
-      <div class="section-title mb-10 flex items-center"><h2 class="text-3xl font-bold tracking-tight">Технологический стек</h2></div>
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Languages</h3>
-          <p class="leading-7 text-body">Kotlin, Java, XML, Gradle Kotlin DSL.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Architecture</h3>
-          <p class="leading-7 text-body">MVVM, Clean Architecture, MVI, Repository pattern, Single-Activity, модульность.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Jetpack</h3>
-          <p class="leading-7 text-body">ViewModel, Navigation, Room, Paging 3, View Binding, Lifecycle, Coroutines / Flow / StateFlow.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Network &amp; DI</h3>
-          <p class="leading-7 text-body">Retrofit, OkHttp, Moshi, Dagger Hilt, Glide.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Data</h3>
-          <p class="leading-7 text-body">Room, SQLite, SharedPreferences / DataStore, offline caching.</p>
-        </div>
-        <div class="reveal rounded-2xl border border-border bg-panel/75 p-6">
-          <h3 class="mb-4 font-mono text-xs font-semibold uppercase tracking-[.22em] text-accent">Tools</h3>
-          <p class="leading-7 text-body">Android Studio, Git, GitHub, Gradle, Kotlin Multiplatform (pet).</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="mx-auto max-w-6xl px-5 pb-20 md:px-8 md:pb-28">
-      <div class="card reveal rounded-3xl p-8 text-center md:p-12">
-        <h2 class="mb-4 text-3xl font-extrabold tracking-tight md:text-4xl">Нужен Android-разработчик в команду?</h2>
-        <p class="mx-auto mb-8 max-w-2xl text-lg leading-8 text-body">Готов обсудить full-time и удалённые проекты. Пишите на почту или в LinkedIn — отвечу по задачам и формату сотрудничества.</p>
-        <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="mailto:7906241@gmail.com" class="w-full rounded-full bg-accent px-6 py-4 font-mono text-sm font-semibold text-[#1b1738] transition hover:-translate-y-0.5 hover:bg-white sm:w-auto">7906241@gmail.com</a>
-          <a href="https://www.linkedin.com/in/andrey-pototskiy-7a04721bb" target="_blank" rel="noreferrer" class="w-full rounded-full bg-panel2 px-6 py-4 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738] sm:w-auto">LinkedIn</a>
-          <a href="https://github.com/Patotski-AS" target="_blank" rel="noreferrer" class="w-full rounded-full bg-panel2 px-6 py-4 font-mono text-sm font-semibold text-text ring-1 ring-border transition hover:bg-accent hover:text-[#1b1738] sm:w-auto">GitHub</a>
-        </div>
-      </div>
-    </section>
+    </noscript>
   </main>
 
-  <footer class="border-t border-border bg-bg py-8">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 text-center md:flex-row md:px-8 md:text-left">
-      <p class="font-mono text-xs text-muted">© 2026 Андрей Потоцкий · Минск · удалённо</p>
-      <div class="flex gap-5 font-mono text-xs">
-        <a class="text-muted transition hover:text-accent" href="mailto:7906241@gmail.com">Email</a>
-        <a class="text-muted transition hover:text-accent" href="https://github.com/Patotski-AS" target="_blank" rel="noreferrer">GitHub</a>
-        <a class="text-muted transition hover:text-accent" href="https://www.linkedin.com/in/andrey-pototskiy-7a04721bb" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-  </script>
+  <!--
+    Редактирование контента: resume-data.js
+    Принципы ATS/HH: settings_resume.md
+    Текстовая версия для скачивания/парсинга: resume.md
+  -->
+  <script src="resume-data.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
