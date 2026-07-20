@@ -52,14 +52,21 @@
       el("button", {
         type: "button",
         className: "btn btn-primary",
+        id: "btn-print-short",
+        text: "Краткое CV (PDF)",
+        title: "1 лист, до 2 страниц",
+      }),
+      el("button", {
+        type: "button",
+        className: "btn btn-ghost",
         id: "btn-print",
-        text: "Скачать PDF",
+        text: "Полное CV (PDF)",
       }),
       el("button", {
         type: "button",
         className: "btn btn-ghost",
         id: "btn-md",
-        text: "Скачать Markdown",
+        text: "Markdown",
       }),
       linkButton(`mailto:${contacts.email}`, "Email", "btn btn-ghost"),
       linkButton(contacts.github, "GitHub", "btn btn-ghost", {
@@ -282,14 +289,21 @@
             el("button", {
               type: "button",
               className: "btn btn-primary btn-lg",
+              id: "btn-print-short-bottom",
+              text: "Краткое CV (PDF)",
+              title: "1 лист, до 2 страниц",
+            }),
+            el("button", {
+              type: "button",
+              className: "btn btn-ghost btn-lg",
               id: "btn-print-bottom",
-              text: "Скачать PDF",
+              text: "Полное CV (PDF)",
             }),
             el("button", {
               type: "button",
               className: "btn btn-ghost btn-lg",
               id: "btn-md-bottom",
-              text: "Скачать Markdown",
+              text: "Markdown",
             }),
             linkButton(`mailto:${contacts.email}`, "Написать на email", "btn btn-ghost btn-lg"),
           ]),
@@ -318,7 +332,7 @@
   function renderFooter(root) {
     const year = new Date().getFullYear();
     root.appendChild(
-      el("footer", { className: "site-footer" }, [
+      el("footer", { className: "site-footer full-only" }, [
         el("div", { className: "container site-footer__inner" }, [
           el("p", {
             text: `© ${year} ${data.person.name} · ${data.contacts.city} · удалённо`,
@@ -339,6 +353,75 @@
             }),
           ]),
         ]),
+      ])
+    );
+  }
+
+  function renderShortCv() {
+    const short = data.short;
+    if (!short) return;
+
+    let host = document.getElementById("short-cv");
+    if (!host) {
+      host = el("article", {
+        id: "short-cv",
+        className: "short-cv",
+        "aria-label": "Краткое резюме для печати",
+      });
+      document.body.appendChild(host);
+    }
+
+    const { person, contacts } = data;
+    const contactLine = [
+      contacts.email,
+      contacts.phone,
+      contacts.city + " · удалённо",
+      contacts.github.replace("https://", ""),
+      contacts.linkedin.replace("https://www.", ""),
+    ].join(" · ");
+
+    host.replaceChildren(
+      el("header", { className: "short-cv__header" }, [
+        el("h1", { text: person.name }),
+        el("p", { className: "short-cv__role", text: `${person.role} · ${person.headline}` }),
+        el("p", { className: "short-cv__contacts", text: contactLine }),
+      ]),
+      el("section", null, [
+        el("h2", { text: "О себе" }),
+        el("p", { text: short.summary }),
+      ]),
+      el("section", null, [
+        el("h2", { text: "Навыки" }),
+        el("p", { text: short.skills }),
+      ]),
+      el("section", null, [
+        el("h2", { text: "Опыт работы" }),
+        ...short.experience.map((job) =>
+          el("div", { className: "short-cv__job" }, [
+            el("p", {
+              className: "short-cv__job-title",
+              text: `${job.role} — ${job.company}`,
+            }),
+            el("p", { className: "short-cv__job-period", text: job.period }),
+            el(
+              "ul",
+              null,
+              job.bullets.map((b) => el("li", { text: b }))
+            ),
+          ])
+        ),
+      ]),
+      el("section", null, [
+        el("h2", { text: "Проекты" }),
+        el(
+          "ul",
+          null,
+          short.projects.map((p) => el("li", { text: `${p.title}: ${p.text}` }))
+        ),
+      ]),
+      el("section", null, [
+        el("h2", { text: "Образование" }),
+        el("p", { text: short.education }),
       ])
     );
   }
@@ -423,13 +506,38 @@
     URL.revokeObjectURL(url);
   }
 
+  function printFull() {
+    document.body.classList.remove("printing-short");
+    window.print();
+  }
+
+  function printShort() {
+    document.body.classList.add("printing-short");
+    const cleanup = () => {
+      document.body.classList.remove("printing-short");
+      window.removeEventListener("afterprint", cleanup);
+    };
+    window.addEventListener("afterprint", cleanup);
+    window.print();
+    // Если afterprint не сработал (редкие браузеры) — снимем класс позже
+    setTimeout(() => {
+      if (document.body.classList.contains("printing-short")) cleanup();
+    }, 60000);
+  }
+
   function bindDownloads() {
-    const printIds = ["btn-print", "btn-print-bottom", "nav-print"];
+    const fullIds = ["btn-print", "btn-print-bottom", "nav-print"];
+    const shortIds = ["btn-print-short", "btn-print-short-bottom", "nav-print-short"];
     const mdIds = ["btn-md", "btn-md-bottom", "nav-md"];
 
-    printIds.forEach((id) => {
+    fullIds.forEach((id) => {
       const node = document.getElementById(id);
-      if (node) node.addEventListener("click", () => window.print());
+      if (node) node.addEventListener("click", printFull);
+    });
+
+    shortIds.forEach((id) => {
+      const node = document.getElementById(id);
+      if (node) node.addEventListener("click", printShort);
     });
 
     mdIds.forEach((id) => {
@@ -473,6 +581,7 @@
     renderEducation(app);
     renderContacts(app);
     renderFooter(app);
+    renderShortCv();
 
     const brand = document.getElementById("brand-name");
     if (brand) brand.textContent = data.person.name;

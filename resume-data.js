@@ -228,4 +228,54 @@ window.RESUME = {
     title: "Открыт к роли Android-разработчика",
     text: "Готов обсудить full-time и удалённые предложения. Напишите на email или в LinkedIn — отвечу по стеку, задачам и формату работы.",
   },
+
+  /**
+   * Краткая версия для PDF на 1 лист (до 2 страниц).
+   * Держите текст коротким: 1 summary, 2–3 места работы, 2–3 буллета, без длинных проектов.
+   */
+  short: {
+    summary:
+      "Android-разработчик (Kotlin). Production в fintech: Webbankir (1 млн+ скачиваний). Clean Architecture / MVVM, Coroutines / Flow, Jetpack, Retrofit, Room. Открыт к full-time / remote.",
+    skills:
+      "Kotlin, Java, Android SDK, Jetpack Compose, XML / View Binding, MVVM, Clean Architecture, Coroutines, Flow, Room, Retrofit, OkHttp, Hilt, Navigation, Git, Gradle, REST API",
+    experience: [
+      {
+        period: "07.2023 — н.в.",
+        company: "МФК Webbankir",
+        role: "Android-разработчик",
+        bullets: [
+          "Развитие Android-приложения fintech (1 млн+ скачиваний): бизнес-фичи, рефакторинг, production-багфиксы.",
+          "Участие в миграции архитектуры: модульность, Clean Architecture / MVVM, Jetpack, Coroutines / Flow, REST API.",
+        ],
+      },
+      {
+        period: "05.2022 — 06.2023",
+        company: "R&D Horizont",
+        role: "Android Developer",
+        bullets: [
+          "Разработка Android-приложений на Kotlin (XML / View Binding, REST API) в Scrum-команде.",
+        ],
+      },
+      {
+        period: "2021 — 2022",
+        company: "RS School",
+        role: "Android Kotlin (практика)",
+        bullets: [
+          "MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3; pet-проекты TMDb, Pomodoro.",
+        ],
+      },
+    ],
+    projects: [
+      {
+        title: "TMDb",
+        text: "Kotlin, Clean Architecture, MVVM, Flow, Hilt, Retrofit, Room, Paging 3 — github.com/Patotski-AS/TMDb",
+      },
+      {
+        title: "vk_kmp",
+        text: "Kotlin Multiplatform (Android + Desktop), shared-логика — github.com/Patotski-AS/vk_kmp",
+      },
+    ],
+    education:
+      "RS School — Android Kotlin (2021–2022); IT-Academy — Java Core (2021); beONmax — Kotlin (2021).",
+  },
 };

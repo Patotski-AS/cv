@@ -825,4 +825,75 @@ main {
   .site-footer {
     border-top: 1px solid #ccc;
   }
+
+  /* ----- Short CV (1 sheet / max 2 pages) ----- */
+  body.printing-short #app,
+  body.printing-short .site-nav,
+  body.printing-short .full-only {
+    display: none !important;
+  }
+
+  body.printing-short .short-cv {
+    display: block !important;
+    color: #111;
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+
+  body.printing-short .short-cv h1 {
+    margin: 0 0 0.15rem;
+    font-size: 16pt;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  body.printing-short .short-cv h2 {
+    margin: 0.65rem 0 0.25rem;
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #999;
+    padding-bottom: 0.15rem;
+  }
+
+  body.printing-short .short-cv p,
+  body.printing-short .short-cv li {
+    margin: 0 0 0.2rem;
+  }
+
+  body.printing-short .short-cv ul {
+    margin: 0.15rem 0 0.35rem;
+    padding-left: 1.1rem;
+  }
+
+  body.printing-short .short-cv__role {
+    font-weight: 600;
+    margin-bottom: 0.2rem !important;
+  }
+
+  body.printing-short .short-cv__contacts {
+    font-size: 8.5pt;
+    color: #333;
+  }
+
+  body.printing-short .short-cv__job {
+    margin-bottom: 0.4rem;
+  }
+
+  body.printing-short .short-cv__job-title {
+    font-weight: 700;
+    margin-bottom: 0 !important;
+  }
+
+  body.printing-short .short-cv__job-period {
+    font-size: 8.5pt;
+    color: #444;
+    margin-bottom: 0.15rem !important;
+  }
+}
+
+/* Short CV: hidden on screen, used only for compact PDF */
+.short-cv {
+  display: none;
 }
