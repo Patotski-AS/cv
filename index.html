@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Потоцкий Андрей — Android-разработчик (Kotlin)</title>
+    <meta name="description" content="Android Developer (Kotlin, Jetpack Compose, KMP, Flutter), 4,5+ года коммерческого опыта. Резюме и скачивание краткой версии в PDF, Markdown, TXT, JSON, vCard.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root{
+          --paper:#eef1f5; --card:#ffffff; --ink:#14213d; --muted:#5a6578; --line:#d3d9e3;
+          --accent:#2748e8; --accent-ink:#ffffff; --mark:#ffb703;
+          --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+          --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+        }
+        @media (prefers-color-scheme:dark){
+          :root{--paper:#0f1626; --card:#172036; --ink:#e8ecf5; --muted:#9aa6bd; --line:#2a3550; --accent:#7f97ff; --accent-ink:#0f1626}
+        }
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--serif)}
+        a{color:var(--accent);text-underline-offset:3px}
+        a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+        h1,h2,h3,.ui{font-family:var(--sans)}
+        .wrap{max-width:1120px;margin:0 auto;padding:clamp(16px,4vw,48px);display:grid;grid-template-columns:320px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+        aside{position:sticky;top:24px;display:grid;gap:24px}
+        h1{font-size:clamp(2rem,4vw,2.6rem);line-height:1.05;font-weight:800;margin:0 0 8px;letter-spacing:-.02em}
+        .role{font:600 1rem/1.4 var(--sans);color:var(--muted);margin:0}
+        .contacts{list-style:none;padding:0;margin:0;display:grid;gap:4px;font:400 .95rem var(--sans)}
+        .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+        .panel h2{font-size:1rem;margin:0 0 4px}
+        .panel p{font:400 .88rem/1.45 var(--sans);color:var(--muted);margin:0 0 12px}
+        .dl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+        .dl a,.dl button{font:600 .9rem var(--sans);text-align:center;text-decoration:none;cursor:pointer;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:8px;padding:10px 8px;transition:border-color .15s,background .15s}
+        .dl a:hover,.dl button:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+        .dl .primary{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+        .dl .primary:hover{background:var(--accent);filter:brightness(1.1)}
+        .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+        .tags li{font:600 .8rem var(--sans);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+        aside h2.small{font-size:.95rem;margin:0 0 8px}
+        .skillgroup{margin-bottom:14px}
+        .skillgroup h3{font-size:.8rem;color:var(--muted);margin:0 0 6px;font-weight:600}
+        main section{margin-bottom:48px}
+        main h2{font-size:1.5rem;font-weight:800;letter-spacing:-.01em;margin:0 0 18px}
+        .lead{font-size:1.2rem;line-height:1.6}
+        .stats{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0;padding:0;list-style:none}
+        .stats li{font:600 .9rem var(--sans);border-left:3px solid var(--mark);padding:2px 12px}
+        .stats b{display:block;font-size:1.3rem;font-weight:800}
+        .job{position:relative;padding:0 0 28px 28px;border-left:2px solid var(--line);margin-left:6px}
+        .job:last-child{padding-bottom:0}
+        .job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--paper)}
+        .job h3{font-size:1.15rem;margin:0}
+        .job .meta{font:600 .85rem var(--sans);color:var(--muted);margin:2px 0 10px}
+        .job ul,.sdd ul,.proj ul{margin:0 0 10px;padding-left:1.2em}
+        .job li,.sdd li,.proj li{margin-bottom:4px}
+        .stack{font:400 .85rem/1.5 var(--sans);color:var(--muted)}
+        .proj{display:grid;gap:16px}
+        .proj article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+        .proj h3{margin:0 0 6px;font-size:1.05rem}
+        .proj p{margin:0 0 8px}
+        footer{font:400 .85rem var(--sans);color:var(--muted);padding:0 0 40px}
+        .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--paper);font:600 .9rem var(--sans);padding:10px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+        .toast.show{opacity:1;transform:translateX(-50%)}
+        @media (max-width:860px){.wrap{grid-template-columns:1fr}aside{position:static}}
+        @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+        @media print{
+          :root{--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb;--accent:#000}
+          body{font-size:10.5pt}.wrap{display:block;padding:0}aside{position:static}
+          .panel.dlpanel,.toast{display:none}.job,.proj article{break-inside:avoid}
+          a{text-decoration:none;color:#000}
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+
+    <aside>
+        <header>
+            <h1>Потоцкий Андрей</h1>
+            <p class="role">Android-разработчик (Android Developer)<br>Kotlin · Jetpack Compose · KMP · Flutter · AI-assisted</p>
+        </header>
+
+        <ul class="contacts">
+            <li>Минск, Беларусь · удалённо</li>
+            <li><a href="https://t.me/PAndreyS_84">Telegram @PAndreyS_84</a></li>
+            <li><a href="mailto:7906241@gmail.com">7906241@gmail.com</a></li>
+            <li><a href="https://github.com/Patotski-AS">github.com/Patotski-AS</a></li>
+            <li><a href="https://www.linkedin.com/in/andrey-pototskiy-7a04721bb">linkedin.com/in/andrey-pototskiy-7a04721bb</a></li>
+        </ul>
+
+        <div class="panel dlpanel">
+            <h2>Краткое резюме</h2>
+            <p>Одна страница: суть опыта и стек. Выберите формат.</p>
+            <div class="dl">
+                <a class="primary" href="assets/Patotski_Andrey_CV.pdf" download>Скачать PDF</a>
+                <a href="assets/Patotski_Andrey_CV.md" download>Markdown</a>
+                <a href="assets/Patotski_Andrey_CV.txt" download>Текст (TXT)</a>
+                <a href="assets/Patotski_Andrey_CV.docx" download>DOCX</a>
+                <button type="button" data-fmt="json">JSON Resume</button>
+                <button type="button" data-fmt="vcf">Контакт (vCard)</button>
+                <button type="button" id="print" style="grid-column:1/-1">Печать полной версии</button>
+            </div>
+        </div>
+
+        <div>
+            <h2 class="small">Навыки</h2>
+            <div class="skillgroup"><h3>Языки</h3><ul class="tags"><li>Kotlin</li><li>Java</li><li>Dart</li></ul></div>
+            <div class="skillgroup"><h3>Android</h3><ul class="tags"><li>Jetpack Compose</li><li>XML / ViewBinding</li><li>Coroutines / Flow</li><li>Navigation</li><li>WorkManager</li><li>DataStore</li><li>Room</li><li>Paging 3</li><li>Android SDK</li><li>Jetpack</li><li>Firebase</li><li>Huawei HMS</li></ul></div>
+            <div class="skillgroup"><h3>Архитектура</h3><ul class="tags"><li>Clean Architecture</li><li>MVI</li><li>MVVM</li><li>Multi-module</li><li>SOLID</li><li>Clean Code</li><li>Single Activity</li></ul></div>
+            <div class="skillgroup"><h3>DI и сеть</h3><ul class="tags"><li>Dagger Hilt</li><li>Koin</li><li>Retrofit</li><li>OkHttp</li><li>Ktor</li><li>REST API</li><li>JSON</li></ul></div>
+            <div class="skillgroup"><h3>Кроссплатформа</h3><ul class="tags"><li>Kotlin Multiplatform</li><li>Decompose</li><li>Flutter</li><li>Riverpod</li><li>go_router</li><li>Dio</li></ul></div>
+            <div class="skillgroup"><h3>Качество</h3><ul class="tags"><li>Mockk</li><li>Unit-тесты</li><li>Sentry</li><li>Firebase Crashlytics</li><li>AppMetrica</li><li>Crash-free 99,9%</li></ul></div>
+            <div class="skillgroup"><h3>Инструменты</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>CI/CD</li><li>Pull request</li><li>Code review</li><li>Gradle</li><li>ADB</li></ul></div>
+            <div class="skillgroup"><h3>ИИ и методологии</h3><ul class="tags"><li>LLM</li><li>Claude</li><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>MCP (Git, Jira, Figma)</li><li>AI-агенты</li><li>Оркестрация агентов</li><li>Multi-agent</li><li>Prompt engineering</li><li>Context engineering</li><li>Spec-Driven Development</li><li>AI-assisted разработка</li></ul></div>
+        </div>
+    </aside>
+
+    <main>
+        <section id="about">
+            <h2>О себе</h2>
+            <p class="lead">Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта. Развиваю финтех-приложение с 1+ млн пользователей и держу crash-free выше 99,9%. Создал с нуля транспортную информационную систему.</p>
+            <p>Работаю с многомодульной архитектурой, Jetpack Compose, MVI/MVVM и Clean Architecture. Расширяю профиль в сторону Kotlin Multiplatform и Flutter. Применяю Spec-Driven Development (SDD) и LLM-агентов (Claude, Codex, Cursor): спецификация и план лежат в репозитории, каждый шаг проходит ревью и покрывается тестами. Ищу удалённую работу.</p>
+            <ul class="stats">
+                <li><b>4,5+ года</b>коммерческого опыта</li>
+                <li><b>1+ млн</b>скачиваний Webbankir</li>
+                <li><b>99,9%+</b>crash-free</li>
+                <li><b>2 стека</b>KMP и Flutter по одной спецификации</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Опыт работы</h2>
+            <article class="job">
+                <h3>Android Developer — WB Digital</h3>
+                <p class="meta">июль 2023 — настоящее время · приложение Webbankir (МФО, 1+ млн скачиваний в Google Play)</p>
+                <ul>
+                    <li>Развитие финансового приложения: погашение займа, подписание документов, рефинансирование, шифрование и другие бизнес-фичи.</li>
+                    <li>Поддерживаю уровень crash-free выше 99,9% при аудитории свыше 1 млн пользователей.</li>
+                    <li>Рефакторинг и устранение дефектов в production-приложении.</li>
+                    <li>Multi-module проект: Clean Architecture, MVI/MVVM, Jetpack Compose и XML (ViewBinding).</li>
+                    <li>Push-уведомления через Firebase и Huawei HMS; мониторинг и аналитика: Sentry, Firebase Crashlytics, AppMetrica.</li>
+                </ul>
+                <p class="stack">Kotlin, Java, Compose, Coroutines/Flow, Ktor, Retrofit 2, OkHttp 3, DataStore, WorkManager, Lottie, Coil, Glide.</p>
+            </article>
+            <article class="job">
+                <h3>Android Developer — R&amp;D Horizont (Минск)</h3>
+                <p class="meta">май 2022 — июль 2023 · ETIS, единая транспортная информационная система</p>
+                <ul>
+                    <li>Создал с нуля и поддерживал приложение для наземного общественного транспорта: реклама, остановочные пункты, погода, курс валют; запущено на тестовых автобусах.</li>
+                    <li>Геолокация (LocationManager, GeoJson), загрузка контента (DownloadManager), видео (MediaPlayer), офлайн-хранение (Room, SQLite).</li>
+                    <li>Работал в команде с backend- и frontend-разработчиками и дизайнером.</li>
+                </ul>
+                <p class="stack">Kotlin, Compose, MVVM/MVI, Dagger Hilt, Clean Architecture, Retrofit, OkHttp, Coroutines, Flow, Room, Voyager, DataStore, Mockk.</p>
+            </article>
+        </section>
+
+        <section id="sdd" class="sdd">
+            <h2>Spec-Driven Development и ИИ-ассистенты</h2>
+            <ul>
+                <li>Цикл Spec → Plan → Implement → Verify → Refine. Спецификации и планы версионируются вместе с кодом (<code>docs/plan.md</code>).</li>
+                <li>Правила и контекст для ассистента в репозитории (Cursor rules): архитектура, паттерн фичи, Gradle, git-workflow.</li>
+                <li>Работаю с LLM-ассистентами и агентами: Claude (Claude Code), Codex, Cursor. Подключаю агентов к рабочим инструментам через MCP (Model Context Protocol): Git, Jira, Figma и другие.</li>
+                <li>Настраивал оркестрацию ИИ-агентов: несколько агентов под разные этапы работы, результат проверяю сам.</li>
+                <li>Промптинг и подбор контекста: разбиваю задачу на шаги, даю агенту спецификацию и ограничения, проверяю результат тестами и ревью.</li>
+                <li>Я формулирую требования и критерии приёмки, принимаю архитектурные решения и ревьюю весь код. Ассистент генерирует DTO, мапперы, репозитории и черновики тестов.</li>
+                <li>Маленькие итерации (ветка → pull request), unit-тесты и статический анализ защищают от ошибок генерации.</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="proj">
+            <h2>Проекты</h2>
+            <article>
+                <h3><a href="https://github.com/Patotski-AS/tmdb_kmp">tmdb_kmp</a> — Kotlin Multiplatform (Android + Desktop)</h3>
+                <p>Многомодульная архитектура api/impl, навигация Decompose, DI на Koin, convention-плагины Gradle. Каталог, поиск, карточки фильмов и сериалов, персоны, вход через аккаунт TMDB, избранное.</p>
+                <p class="stack">20+ unit-тестов · 20 pull request</p>
+            </article>
+            <article>
+                <h3><a href="https://github.com/Patotski-AS/tmdb_flutter">tmdb_flutter</a> — перенос на Flutter</h3>
+                <p>Dart, Riverpod 3, go_router, Dio. Перенос по этапам из <code>plan.md</code>, поведение сверялось с KMP-версией.</p>
+                <p class="stack">45+ unit-тестов · 12 pull request</p>
+            </article>
+            <article>
+                <h3><a href="https://github.com/Patotski-AS/TMDb">TMDb (Android)</a> — итоговый проект курса</h3>
+                <p>MVVM, Clean Architecture, Hilt, Retrofit, Room, Paging 3.</p>
+            </article>
+        </section>
+
+        <section id="earlier">
+            <h2>Ранее: промышленность, 2003–2022</h2>
+            <p>Инженерные и управленческие роли: оператор станков с ЧПУ, инженер, заместитель директора по коммерческим вопросам, ведущий инженер по МТС. Работа с документацией, подрядчиками и заказчиками, многозадачность.</p>
+        </section>
+
+        <section id="education">
+            <h2>Образование и курсы</h2>
+            <ul>
+                <li>The Rolling Scopes School — Android Developer (Kotlin), 2021–2022</li>
+                <li>IT Academy — Java Core, 2020–2021</li>
+                <li>СЗТУ (Санкт-Петербург), 2009 — технологии веществ и материалов</li>
+            </ul>
+            <h3 style="margin:20px 0 8px;font-size:1.05rem">Сертификаты</h3>
+            <ul>
+                <li>Android Kotlin — The Rolling Scopes School, февраль 2022 · <a href="https://app.rs.school/certificate/wul5nbh9">app.rs.school/certificate/wul5nbh9</a></li>
+                <li>Kotlin — beONmax, сентябрь 2021 · ID 9DAB8F4F21DED3EAF8FA263D2318CBA4</li>
+                <li>Git. Управление версиями для разработчиков — beONmax, август 2021 · ID D12F48007BC7F2EA4AB510860D079BA7</li>
+                <li>Java Core — IT Academy, январь 2021 · ID M-JC1-6420-5</li>
+            </ul>
+            <p>Языки: русский — свободно, белорусский — родной, английский — B1 (чтение технической документации и переписка).</p>
+        </section>
+
+        <footer>Формат работы: удалённо; трудовой договор, контракт, ГПХ, ИП или агент.</footer>
+    </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+    // Контакты и навыки для JSON Resume и vCard. Краткие PDF, Markdown, TXT и DOCX лежат в assets/.
+    const R = {
+      name: "Потоцкий Андрей",
+      title: "Android-разработчик (Android Developer)",
+      location: "Минск, Беларусь · удалённо",
+      email: "7906241@gmail.com",
+      telegram: "https://t.me/PAndreyS_84",
+      github: "https://github.com/Patotski-AS",
+      linkedin: "https://www.linkedin.com/in/andrey-pototskiy-7a04721bb",
+      url: "https://patotski-as.github.io/cv/",
+      summary: "Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта: финтех-приложение с 1+ млн скачиваний и crash-free выше 99,9% (Webbankir) и транспортная система ETIS, созданная с нуля. Jetpack Compose, multi-module, MVI/MVVM, Clean Architecture. Kotlin Multiplatform, Flutter, Spec-Driven Development, LLM-агенты (Claude, Codex, Cursor), MCP.",
+      jobs: [
+        { company: "WB Digital", position: "Android Developer", start: "2023-07", end: "", period: "июль 2023 — настоящее время",
+          points: ["Webbankir (МФО, 1+ млн скачиваний): погашение займа, подписание документов, рефинансирование, шифрование", "Crash-free выше 99,9% при аудитории свыше 1 млн пользователей", "Рефакторинг и устранение дефектов в production, multi-module, Clean Architecture, MVI/MVVM, Compose"] },
+        { company: "R&D Horizont", position: "Android Developer", start: "2022-05", end: "2023-07", period: "май 2022 — июль 2023",
+          points: ["ETIS: с нуля создал приложение для общественного транспорта (реклама, остановки, погода, геолокация), запущено на тестовых автобусах"] }
+      ],
+      skills: ["Kotlin","Java","Dart","Jetpack Compose","Coroutines/Flow","Clean Architecture","MVI/MVVM","Multi-module","Hilt","Koin","Retrofit","Ktor","Room","Kotlin Multiplatform","Flutter","Mockk","Git","CI/CD","REST API","Spec-Driven Development","LLM","Claude","Claude Code","Codex","Cursor","MCP (Git, Jira, Figma)","Оркестрация ИИ-агентов"],
+      projects: [
+        ["tmdb_kmp", "https://github.com/Patotski-AS/tmdb_kmp", "Kotlin Multiplatform (Android + Desktop), Decompose, Koin"],
+        ["tmdb_flutter", "https://github.com/Patotski-AS/tmdb_flutter", "Flutter, Riverpod 3, go_router, Dio"]
+      ],
+      education: "The Rolling Scopes School — Android Developer (Kotlin), 2021–2022",
+      languages: "русский — свободно, белорусский — родной, английский — B1 (чтение технической документации и переписка)"
+    };
+
+    const builders = {
+      json: () => JSON.stringify({
+        $schema: "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+        basics: { name: R.name, label: R.title, email: R.email, url: R.url, summary: R.summary,
+          location: { city: "Минск", countryCode: "BY" },
+          profiles: [{ network: "GitHub", url: R.github }, { network: "Telegram", url: R.telegram }, { network: "LinkedIn", url: R.linkedin }] },
+        work: R.jobs.map(j => ({ name: j.company, position: j.position, startDate: j.start, ...(j.end && { endDate: j.end }), highlights: j.points })),
+        skills: [{ name: "Основные", keywords: R.skills }],
+        projects: R.projects.map(p => ({ name: p[0], url: p[1], description: p[2] })),
+        education: [{ institution: "The Rolling Scopes School", area: "Android Developer (Kotlin)", startDate: "2021", endDate: "2022" }],
+        languages: [{ language: "Русский", fluency: "Свободно" }, { language: "Белорусский", fluency: "Родной" }, { language: "Английский", fluency: "B1 (чтение технической документации и переписка)" }]
+      }, null, 2),
+
+      vcf: () => ["BEGIN:VCARD","VERSION:3.0",
+        "N:Потоцкий;Андрей;;;", `FN:${R.name}`, "TITLE:Android-разработчик",
+        `EMAIL:${R.email}`, `URL:${R.github}`, `URL:${R.linkedin}`, `NOTE:Telegram ${R.telegram}`, "END:VCARD"].join("\r\n")
+    };
+    const files = {
+      json: ["Patotski_Andrey_resume.json", "application/json"],
+      vcf: ["Patotski_Andrey.vcf", "text/vcard"]
+    };
+    const toast = document.getElementById("toast");
+    function say(msg){ toast.textContent = msg; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2200); }
+
+    document.querySelectorAll("[data-fmt]").forEach(btn => btn.addEventListener("click", () => {
+      const fmt = btn.dataset.fmt, [name, type] = files[fmt];
+      const blob = new Blob([builders[fmt]()], { type: type + ";charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      say("Скачан файл " + name);
+    }));
+    document.getElementById("print").addEventListener("click", () => window.print());
+</script>
+</body>
+</html>
