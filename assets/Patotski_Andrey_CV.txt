@@ -1,7 +1,7 @@
 Потоцкий Андрей
 Android-разработчик (Android Developer, Kotlin)
 Минск, Беларусь · удалённая работа · редкие командировки
-Telegram: @PAndreyS_84 · Email: 7906241@gmail.com · GitHub: github.com/Patotski-AS
+Telegram: @PAndreyS_84 · Email: 7906241@gmail.com · GitHub: github.com/Patotski-AS · LinkedIn: https://www.linkedin.com/in/andrey-pototskiy-7a04721bb
 
 О СЕБЕ
 Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта. Приложение Webbankir: 1+ млн скачиваний, crash-free выше 99,9%. Транспортная информационная система ETIS, созданная с нуля. Jetpack Compose, multi-module, MVI/MVVM, Clean Architecture. Kotlin Multiplatform (KMP) и Flutter. Spec-Driven Development (SDD), LLM-агенты (Claude, Codex, Cursor), MCP. Ищу удалённую работу.
@@ -13,7 +13,7 @@ Android: Android SDK, Jetpack Compose, XML, ViewBinding, Coroutines, Flow, Navig
 DI и сеть: Dagger Hilt, Koin, Retrofit, OkHttp, Ktor, REST API
 Кроссплатформа: Kotlin Multiplatform (KMP), Decompose, Flutter, Riverpod, go_router, Dio
 Качество: unit-тесты, Mockk, Sentry, Firebase Crashlytics, AppMetrica, crash-free 99,9%
-Инструменты: Git, GitHub, pull request, code review, Gradle, Firebase (Messaging), Huawei HMS Push, ADB
+Инструменты: Git, GitHub, CI/CD, pull request, code review, Gradle, Firebase (Messaging), Huawei HMS Push, ADB
 ИИ: LLM, Claude, Claude Code, Codex, Cursor, MCP (Git, Jira, Figma), оркестрация ИИ-агентов, Spec-Driven Development (SDD), prompt engineering
 
 ОПЫТ РАБОТЫ

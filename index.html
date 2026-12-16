@@ -87,6 +87,7 @@
             <li><a href="https://t.me/PAndreyS_84">Telegram @PAndreyS_84</a></li>
             <li><a href="mailto:7906241@gmail.com">7906241@gmail.com</a></li>
             <li><a href="https://github.com/Patotski-AS">github.com/Patotski-AS</a></li>
+            <li><a href="https://www.linkedin.com/in/andrey-pototskiy-7a04721bb">linkedin.com/in/andrey-pototskiy-7a04721bb</a></li>
         </ul>
 
         <div class="panel dlpanel">
@@ -94,8 +95,9 @@
             <p>Одна страница: суть опыта и стек. Выберите формат.</p>
             <div class="dl">
                 <a class="primary" href="assets/Patotski_Andrey_CV.pdf" download>Скачать PDF</a>
-                <button type="button" data-fmt="md">Markdown</button>
-                <button type="button" data-fmt="txt">Текст (TXT)</button>
+                <a href="assets/Patotski_Andrey_CV.md" download>Markdown</a>
+                <a href="assets/Patotski_Andrey_CV.txt" download>Текст (TXT)</a>
+                <a href="assets/Patotski_Andrey_CV.docx" download>DOCX</a>
                 <button type="button" data-fmt="json">JSON Resume</button>
                 <button type="button" data-fmt="vcf">Контакт (vCard)</button>
                 <button type="button" id="print" style="grid-column:1/-1">Печать полной версии</button>
@@ -110,7 +112,7 @@
             <div class="skillgroup"><h3>DI и сеть</h3><ul class="tags"><li>Dagger Hilt</li><li>Koin</li><li>Retrofit</li><li>OkHttp</li><li>Ktor</li><li>REST API</li><li>JSON</li></ul></div>
             <div class="skillgroup"><h3>Кроссплатформа</h3><ul class="tags"><li>Kotlin Multiplatform</li><li>Decompose</li><li>Flutter</li><li>Riverpod</li><li>go_router</li><li>Dio</li></ul></div>
             <div class="skillgroup"><h3>Качество</h3><ul class="tags"><li>Mockk</li><li>Unit-тесты</li><li>Sentry</li><li>Firebase Crashlytics</li><li>AppMetrica</li><li>Crash-free 99,9%</li></ul></div>
-            <div class="skillgroup"><h3>Инструменты</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Pull request</li><li>Code review</li><li>Gradle</li><li>ADB</li></ul></div>
+            <div class="skillgroup"><h3>Инструменты</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>CI/CD</li><li>Pull request</li><li>Code review</li><li>Gradle</li><li>ADB</li></ul></div>
             <div class="skillgroup"><h3>ИИ и методологии</h3><ul class="tags"><li>LLM</li><li>Claude</li><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>MCP (Git, Jira, Figma)</li><li>AI-агенты</li><li>Оркестрация агентов</li><li>Multi-agent</li><li>Prompt engineering</li><li>Context engineering</li><li>Spec-Driven Development</li><li>AI-assisted разработка</li></ul></div>
         </div>
     </aside>
@@ -213,7 +215,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-    // Единый источник данных для краткого резюме. Правьте здесь.
+    // Контакты и навыки для JSON Resume и vCard. Краткие PDF, Markdown, TXT и DOCX лежат в assets/.
     const R = {
       name: "Потоцкий Андрей",
       title: "Android-разработчик (Android Developer)",
@@ -221,6 +223,7 @@
       email: "7906241@gmail.com",
       telegram: "https://t.me/PAndreyS_84",
       github: "https://github.com/Patotski-AS",
+      linkedin: "https://www.linkedin.com/in/andrey-pototskiy-7a04721bb",
       url: "https://patotski-as.github.io/cv/",
       summary: "Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта: финтех-приложение с 1+ млн скачиваний и crash-free выше 99,9% (Webbankir) и транспортная система ETIS, созданная с нуля. Jetpack Compose, multi-module, MVI/MVVM, Clean Architecture. Kotlin Multiplatform, Flutter, Spec-Driven Development, LLM-агенты (Claude, Codex, Cursor), MCP.",
       jobs: [
@@ -229,7 +232,7 @@
         { company: "R&D Horizont", position: "Android Developer", start: "2022-05", end: "2023-07", period: "май 2022 — июль 2023",
           points: ["ETIS: с нуля создал приложение для общественного транспорта (реклама, остановки, погода, геолокация), запущено на тестовых автобусах"] }
       ],
-      skills: ["Kotlin","Java","Dart","Jetpack Compose","Coroutines/Flow","Clean Architecture","MVI/MVVM","Multi-module","Hilt","Koin","Retrofit","Ktor","Room","Kotlin Multiplatform","Flutter","Mockk","Git","REST API","Spec-Driven Development","LLM","Claude","Claude Code","Codex","Cursor","MCP (Git, Jira, Figma)","Оркестрация ИИ-агентов"],
+      skills: ["Kotlin","Java","Dart","Jetpack Compose","Coroutines/Flow","Clean Architecture","MVI/MVVM","Multi-module","Hilt","Koin","Retrofit","Ktor","Room","Kotlin Multiplatform","Flutter","Mockk","Git","CI/CD","REST API","Spec-Driven Development","LLM","Claude","Claude Code","Codex","Cursor","MCP (Git, Jira, Figma)","Оркестрация ИИ-агентов"],
       projects: [
         ["tmdb_kmp", "https://github.com/Patotski-AS/tmdb_kmp", "Kotlin Multiplatform (Android + Desktop), Decompose, Koin"],
         ["tmdb_flutter", "https://github.com/Patotski-AS/tmdb_flutter", "Flutter, Riverpod 3, go_router, Dio"]
@@ -239,31 +242,11 @@
     };
 
     const builders = {
-      md: () => [
-        `# ${R.name}`, `**${R.title}**`, "",
-        `${R.location} · [Telegram](${R.telegram}) · [${R.email}](mailto:${R.email}) · [GitHub](${R.github})`, "",
-        "## О себе", R.summary, "",
-        "## Опыт", ...R.jobs.flatMap(j => [`### ${j.position} — ${j.company} (${j.period})`, ...j.points.map(p => `- ${p}`), ""]),
-        "## Навыки", R.skills.join(", "), "",
-        "## Проекты", ...R.projects.map(p => `- [${p[0]}](${p[1]}) — ${p[2]}`), "",
-        "## Образование", R.education, "", `Языки: ${R.languages}`
-      ].join("\n"),
-
-      txt: () => [
-        R.name, R.title, R.location,
-        `Telegram: ${R.telegram} | Email: ${R.email} | GitHub: ${R.github}`, "",
-        "О СЕБЕ", R.summary, "",
-        "ОПЫТ", ...R.jobs.flatMap(j => [`${j.position}, ${j.company} (${j.period})`, ...j.points.map(p => `- ${p}`), ""]),
-        "НАВЫКИ", R.skills.join(", "), "",
-        "ПРОЕКТЫ", ...R.projects.map(p => `- ${p[0]}: ${p[1]} (${p[2]})`), "",
-        "ОБРАЗОВАНИЕ", R.education, `Языки: ${R.languages}`
-      ].join("\n"),
-
       json: () => JSON.stringify({
         $schema: "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
         basics: { name: R.name, label: R.title, email: R.email, url: R.url, summary: R.summary,
           location: { city: "Минск", countryCode: "BY" },
-          profiles: [{ network: "GitHub", url: R.github }, { network: "Telegram", url: R.telegram }] },
+          profiles: [{ network: "GitHub", url: R.github }, { network: "Telegram", url: R.telegram }, { network: "LinkedIn", url: R.linkedin }] },
         work: R.jobs.map(j => ({ name: j.company, position: j.position, startDate: j.start, ...(j.end && { endDate: j.end }), highlights: j.points })),
         skills: [{ name: "Основные", keywords: R.skills }],
         projects: R.projects.map(p => ({ name: p[0], url: p[1], description: p[2] })),
@@ -273,13 +256,11 @@
 
       vcf: () => ["BEGIN:VCARD","VERSION:3.0",
         "N:Потоцкий;Андрей;;;", `FN:${R.name}`, "TITLE:Android-разработчик",
-        `EMAIL:${R.email}`, `URL:${R.github}`, `NOTE:Telegram ${R.telegram}`, "END:VCARD"].join("\r\n")
+        `EMAIL:${R.email}`, `URL:${R.github}`, `URL:${R.linkedin}`, `NOTE:Telegram ${R.telegram}`, "END:VCARD"].join("\r\n")
     };
     const files = {
-      md: ["Potocki_Andrey_CV_short.md", "text/markdown"],
-      txt: ["Potocki_Andrey_CV_short.txt", "text/plain"],
-      json: ["Potocki_Andrey_resume.json", "application/json"],
-      vcf: ["Potocki_Andrey.vcf", "text/vcard"]
+      json: ["Patotski_Andrey_resume.json", "application/json"],
+      vcf: ["Patotski_Andrey.vcf", "text/vcard"]
     };
     const toast = document.getElementById("toast");
     function say(msg){ toast.textContent = msg; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2200); }

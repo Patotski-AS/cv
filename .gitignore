@@ -1,0 +1,15 @@
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+out/
+
+# ОС
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Редакторы и временные файлы
+*.tmp
+*~
+*.swp
+/docs/spec.md
