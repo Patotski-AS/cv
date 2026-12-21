@@ -26,6 +26,7 @@
         h1,h2,h3,.ui{font-family:var(--sans)}
         .wrap{max-width:1120px;margin:0 auto;padding:clamp(16px,4vw,48px);display:grid;grid-template-columns:320px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
         aside{position:sticky;top:24px;display:grid;gap:24px}
+        .portrait{display:block;border-radius:50%;margin-bottom:16px}
         h1{font-size:clamp(2rem,4vw,2.6rem);line-height:1.05;font-weight:800;margin:0 0 8px;letter-spacing:-.02em}
         .role{font:600 1rem/1.4 var(--sans);color:var(--muted);margin:0}
         .contacts{list-style:none;padding:0;margin:0;display:grid;gap:4px;font:400 .95rem var(--sans)}
@@ -66,6 +67,7 @@
         @media (max-width:860px){.wrap{grid-template-columns:1fr}aside{position:static}}
         @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
         @media print{
+          .portrait{display:none}
           :root{--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb;--accent:#000}
           body{font-size:10.5pt}.wrap{display:block;padding:0}aside{position:static}
           .panel.dlpanel,.toast{display:none}.job,.proj article{break-inside:avoid}
@@ -78,8 +80,9 @@
 
     <aside>
         <header>
+            <img class="portrait" src="assets/portrait.webp" width="150" height="150" alt="">
             <h1>Потоцкий Андрей</h1>
-            <p class="role">Android-разработчик (Android Developer)<br>Kotlin · Jetpack Compose · KMP · Flutter · AI-assisted</p>
+            <p class="role">Android Developer<br>Kotlin · Jetpack Compose</p>
         </header>
 
         <ul class="contacts">
@@ -92,7 +95,7 @@
 
         <div class="panel dlpanel">
             <h2>Краткое резюме</h2>
-            <p>Одна страница: суть опыта и стек. Выберите формат.</p>
+            <p>Выберите формат для скачивания.</p>
             <div class="dl">
                 <a class="primary" href="assets/Patotski_Andrey_CV.pdf" download>Скачать PDF</a>
                 <a href="assets/Patotski_Andrey_CV.md" download>Markdown</a>
@@ -111,17 +114,17 @@
             <div class="skillgroup"><h3>Архитектура</h3><ul class="tags"><li>Clean Architecture</li><li>MVI</li><li>MVVM</li><li>Multi-module</li><li>SOLID</li><li>Clean Code</li><li>Single Activity</li></ul></div>
             <div class="skillgroup"><h3>DI и сеть</h3><ul class="tags"><li>Dagger Hilt</li><li>Koin</li><li>Retrofit</li><li>OkHttp</li><li>Ktor</li><li>REST API</li><li>JSON</li></ul></div>
             <div class="skillgroup"><h3>Кроссплатформа</h3><ul class="tags"><li>Kotlin Multiplatform</li><li>Decompose</li><li>Flutter</li><li>Riverpod</li><li>go_router</li><li>Dio</li></ul></div>
-            <div class="skillgroup"><h3>Качество</h3><ul class="tags"><li>Mockk</li><li>Unit-тесты</li><li>Sentry</li><li>Firebase Crashlytics</li><li>AppMetrica</li><li>Crash-free 99,9%</li></ul></div>
-            <div class="skillgroup"><h3>Инструменты</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>CI/CD</li><li>Pull request</li><li>Code review</li><li>Gradle</li><li>ADB</li></ul></div>
-            <div class="skillgroup"><h3>ИИ и методологии</h3><ul class="tags"><li>LLM</li><li>Claude</li><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>MCP (Git, Jira, Figma)</li><li>AI-агенты</li><li>Оркестрация агентов</li><li>Multi-agent</li><li>Prompt engineering</li><li>Context engineering</li><li>Spec-Driven Development</li><li>AI-assisted разработка</li></ul></div>
+            <div class="skillgroup"><h3>Качество</h3><ul class="tags"><li>MockK</li><li>Unit-тесты</li><li>Sentry</li><li>Firebase Crashlytics</li><li>AppMetrica</li><li>Code review</li></ul></div>
+            <div class="skillgroup"><h3>Инструменты</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>CI/CD</li><li>Gradle Kotlin DSL</li><li>Convention Plugins</li><li>Version Catalog</li><li>ADB</li></ul></div>
+            <div class="skillgroup"><h3>ИИ и методологии</h3><ul class="tags"><li>Spec-Driven Development</li><li>Оркестрация ИИ-агентов</li><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>MCP (Git, Jira, Figma)</li></ul></div>
         </div>
     </aside>
 
     <main>
         <section id="about">
             <h2>О себе</h2>
-            <p class="lead">Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта. Развиваю финтех-приложение с 1+ млн пользователей и держу crash-free выше 99,9%. Создал с нуля транспортную информационную систему.</p>
-            <p>Работаю с многомодульной архитектурой, Jetpack Compose, MVI/MVVM и Clean Architecture. Расширяю профиль в сторону Kotlin Multiplatform и Flutter. Применяю Spec-Driven Development (SDD) и LLM-агентов (Claude, Codex, Cursor): спецификация и план лежат в репозитории, каждый шаг проходит ревью и покрывается тестами. Ищу удалённую работу.</p>
+            <p class="lead">Более 4,5 лет разрабатываю Android-приложения на Kotlin. В Webbankir реализовал ключевые сценарии оформления и обслуживания займов и перевёл основные экраны с XML на Jetpack Compose.</p>
+            <p>В команде ETIS был единственным Android-разработчиком. С нуля спроектировал и разработал приложение для бортовых устройств, которое работает всю смену автобуса даже без интернета.</p>
             <ul class="stats">
                 <li><b>4,5+ года</b>коммерческого опыта</li>
                 <li><b>1+ млн</b>скачиваний Webbankir</li>
@@ -134,38 +137,35 @@
             <h2>Опыт работы</h2>
             <article class="job">
                 <h3>Android Developer — WB Digital</h3>
-                <p class="meta">июль 2023 — настоящее время · приложение Webbankir (МФО, 1+ млн скачиваний в Google Play)</p>
+                <p class="meta">июль 2023 — настоящее время · Webbankir · более 1 млн скачиваний в Google Play · crash-free выше 99,9%</p>
                 <ul>
-                    <li>Развитие финансового приложения: погашение займа, подписание документов, рефинансирование, шифрование и другие бизнес-фичи.</li>
-                    <li>Поддерживаю уровень crash-free выше 99,9% при аудитории свыше 1 млн пользователей.</li>
-                    <li>Рефакторинг и устранение дефектов в production-приложении.</li>
-                    <li>Multi-module проект: Clean Architecture, MVI/MVVM, Jetpack Compose и XML (ViewBinding).</li>
-                    <li>Push-уведомления через Firebase и Huawei HMS; мониторинг и аналитика: Sentry, Firebase Crashlytics, AppMetrica.</li>
+                    <li>Разработал калькулятор займа, реализовал оформление, пролонгацию и рефинансирование займов, подписание договоров. Дорабатывал сценарий погашения.</li>
+                    <li>Выполнил основную часть редизайна главного экрана для клиентов с активным займом и без него. Разрабатывал компоненты UI Kit.</li>
+                    <li>При переносе основных экранов с XML на Jetpack Compose перешёл от MVVM к MVI и разделил функциональность на модули API и реализации (impl). Участвовал в миграции с Java на Kotlin.</li>
+                    <li>Разрабатывал Gradle Convention Plugins для общей настройки Android-модулей, Kotlin, Compose, тестов и сборки. Для управления зависимостями использовал Version Catalog и Gradle Kotlin DSL.</li>
+                    <li>Работал с Android Keystore, защищённым хранением данных и HMAC-SHA256.</li>
+                    <li>Анализирую сбои приложения и исправляю ошибки. Регулярно провожу code review, обсуждаю требования и технические решения с аналитиками, дизайнерами и backend-разработчиками.</li>
                 </ul>
-                <p class="stack">Kotlin, Java, Compose, Coroutines/Flow, Ktor, Retrofit 2, OkHttp 3, DataStore, WorkManager, Lottie, Coil, Glide.</p>
             </article>
             <article class="job">
                 <h3>Android Developer — R&amp;D Horizont (Минск)</h3>
                 <p class="meta">май 2022 — июль 2023 · ETIS, единая транспортная информационная система</p>
                 <ul>
-                    <li>Создал с нуля и поддерживал приложение для наземного общественного транспорта: реклама, остановочные пункты, погода, курс валют; запущено на тестовых автобусах.</li>
-                    <li>Геолокация (LocationManager, GeoJson), загрузка контента (DownloadManager), видео (MediaPlayer), офлайн-хранение (Room, SQLite).</li>
-                    <li>Работал в команде с backend- и frontend-разработчиками и дизайнером.</li>
+                    <li>Спроектировал архитектуру и разработал приложение для бортовых устройств на Android 7 и 9. Приложение запустили на тестовых автобусах.</li>
+                    <li>Реализовал автозапуск при включении устройства, восстановление после завершения процесса и работу без интернета. Геолокацию и обновление приложения вынес в отдельные процессы.</li>
+                    <li>Настроил показ остановок, погоды и курсов валют, воспроизведение рекламы по расписанию, фоновую загрузку, кеширование и обновление контента.</li>
+                    <li>Устанавливал и настраивал готовые модифицированные прошивки, адаптировал интерфейс под разные разрешения экранов и оптимизировал расход памяти.</li>
+                    <li>Разрабатывал компоненты UI Kit, писал unit-тесты. Согласовывал решения с дизайнером и backend-разработчиками.</li>
                 </ul>
-                <p class="stack">Kotlin, Compose, MVVM/MVI, Dagger Hilt, Clean Architecture, Retrofit, OkHttp, Coroutines, Flow, Room, Voyager, DataStore, Mockk.</p>
             </article>
         </section>
 
         <section id="sdd" class="sdd">
             <h2>Spec-Driven Development и ИИ-ассистенты</h2>
             <ul>
-                <li>Цикл Spec → Plan → Implement → Verify → Refine. Спецификации и планы версионируются вместе с кодом (<code>docs/plan.md</code>).</li>
-                <li>Правила и контекст для ассистента в репозитории (Cursor rules): архитектура, паттерн фичи, Gradle, git-workflow.</li>
-                <li>Работаю с LLM-ассистентами и агентами: Claude (Claude Code), Codex, Cursor. Подключаю агентов к рабочим инструментам через MCP (Model Context Protocol): Git, Jira, Figma и другие.</li>
-                <li>Настраивал оркестрацию ИИ-агентов: несколько агентов под разные этапы работы, результат проверяю сам.</li>
-                <li>Промптинг и подбор контекста: разбиваю задачу на шаги, даю агенту спецификацию и ограничения, проверяю результат тестами и ревью.</li>
-                <li>Я формулирую требования и критерии приёмки, принимаю архитектурные решения и ревьюю весь код. Ассистент генерирует DTO, мапперы, репозитории и черновики тестов.</li>
-                <li>Маленькие итерации (ветка → pull request), unit-тесты и статический анализ защищают от ошибок генерации.</li>
+                <li>Начал применять ИИ в личных проектах TMDB. Последние полгода использую корпоративную ИИ-платформу для анализа кода, поиска причин ошибок и разработки новых функций.</li>
+                <li>Самостоятельно настроил оркестрацию агентов. Небольшие задачи выполняет один агент. Для крупных задач один исследует код, второй согласует со мной план, несколько агентов параллельно реализуют его, а отдельный агент проводит ревью.</li>
+                <li>Храню спецификации и планы вместе с кодом, создаю правила и Skills для агентов. Сам принимаю архитектурные решения и проверяю итоговый код.</li>
             </ul>
         </section>
 
@@ -225,14 +225,14 @@
       github: "https://github.com/Patotski-AS",
       linkedin: "https://www.linkedin.com/in/andrey-pototskiy-7a04721bb",
       url: "https://patotski-as.github.io/cv/",
-      summary: "Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта: финтех-приложение с 1+ млн скачиваний и crash-free выше 99,9% (Webbankir) и транспортная система ETIS, созданная с нуля. Jetpack Compose, multi-module, MVI/MVVM, Clean Architecture. Kotlin Multiplatform, Flutter, Spec-Driven Development, LLM-агенты (Claude, Codex, Cursor), MCP.",
+      summary: Array.from(document.querySelectorAll("#about p"), p => p.textContent).join(" "),
       jobs: [
         { company: "WB Digital", position: "Android Developer", start: "2023-07", end: "", period: "июль 2023 — настоящее время",
-          points: ["Webbankir (МФО, 1+ млн скачиваний): погашение займа, подписание документов, рефинансирование, шифрование", "Crash-free выше 99,9% при аудитории свыше 1 млн пользователей", "Рефакторинг и устранение дефектов в production, multi-module, Clean Architecture, MVI/MVVM, Compose"] },
+          points: Array.from(document.querySelectorAll(".job:first-of-type .meta, .job:first-of-type li"), el => el.textContent) },
         { company: "R&D Horizont", position: "Android Developer", start: "2022-05", end: "2023-07", period: "май 2022 — июль 2023",
-          points: ["ETIS: с нуля создал приложение для общественного транспорта (реклама, остановки, погода, геолокация), запущено на тестовых автобусах"] }
+          points: Array.from(document.querySelectorAll(".job:last-of-type .meta, .job:last-of-type li"), el => el.textContent) }
       ],
-      skills: ["Kotlin","Java","Dart","Jetpack Compose","Coroutines/Flow","Clean Architecture","MVI/MVVM","Multi-module","Hilt","Koin","Retrofit","Ktor","Room","Kotlin Multiplatform","Flutter","Mockk","Git","CI/CD","REST API","Spec-Driven Development","LLM","Claude","Claude Code","Codex","Cursor","MCP (Git, Jira, Figma)","Оркестрация ИИ-агентов"],
+      skills: Array.from(document.querySelectorAll(".tags li"), li => li.textContent),
       projects: [
         ["tmdb_kmp", "https://github.com/Patotski-AS/tmdb_kmp", "Kotlin Multiplatform (Android + Desktop), Decompose, Koin"],
         ["tmdb_flutter", "https://github.com/Patotski-AS/tmdb_flutter", "Flutter, Riverpod 3, go_router, Dio"]
