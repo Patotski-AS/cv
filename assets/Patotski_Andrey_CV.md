@@ -1,54 +1,76 @@
 # Потоцкий Андрей
-**Android-разработчик (Android Developer, Kotlin)**
-Минск, Беларусь · удалённая работа · редкие командировки
-Telegram: @PAndreyS_84 · Email: 7906241@gmail.com · GitHub: github.com/Patotski-AS · LinkedIn: https://www.linkedin.com/in/andrey-pototskiy-7a04721bb
+
+Android Developer · Kotlin · Jetpack Compose
+
+Минск, Беларусь · удалённо · редкие командировки
+
+7906241@gmail.com · https://t.me/PAndreyS_84 · https://github.com/Patotski-AS
+
+https://www.linkedin.com/in/andrey-pototskiy-7a04721bb
 
 ## О себе
-Android-разработчик (Kotlin) с 4,5+ годами коммерческого опыта. Приложение Webbankir: 1+ млн скачиваний, crash-free выше 99,9%. Транспортная информационная система ETIS, созданная с нуля. Jetpack Compose, multi-module, MVI/MVVM, Clean Architecture. Kotlin Multiplatform (KMP) и Flutter. Spec-Driven Development (SDD), LLM-агенты (Claude, Codex, Cursor), MCP. Ищу удалённую работу.
 
-## Навыки
-Языки: Kotlin, Java, Dart
-Android: Android SDK, Jetpack Compose, XML, ViewBinding, Coroutines, Flow, Navigation, WorkManager, DataStore, Room, SQLite, Paging 3
-Архитектура: Clean Architecture, MVI, MVVM, multi-module, SOLID
-DI и сеть: Dagger Hilt, Koin, Retrofit, OkHttp, Ktor, REST API
-Кроссплатформа: Kotlin Multiplatform (KMP), Decompose, Flutter, Riverpod, go_router, Dio
-Качество: unit-тесты, Mockk, Sentry, Firebase Crashlytics, AppMetrica, crash-free 99,9%
-Инструменты: Git, GitHub, CI/CD, pull request, code review, Gradle, Firebase (Messaging), Huawei HMS Push, ADB
-ИИ: LLM, Claude, Claude Code, Codex, Cursor, MCP (Git, Jira, Figma), оркестрация ИИ-агентов, Spec-Driven Development (SDD), prompt engineering
+Более 4,5 лет разрабатываю Android-приложения на Kotlin. В Webbankir реализовал ключевые сценарии оформления и обслуживания займов и перевёл основные экраны с XML на Jetpack Compose. В команде ETIS был единственным Android-разработчиком. С нуля спроектировал и разработал приложение для бортовых устройств, которое работает всю смену автобуса даже без интернета.
 
 ## Опыт работы
 
 ### Android Developer — WB Digital
-июль 2023 — настоящее время · приложение Webbankir (МФО, 1+ млн скачиваний в Google Play)
-- Развитие финансового приложения: погашение займа, подписание документов, рефинансирование, шифрование.
-- Поддерживаю уровень crash-free выше 99,9% при аудитории свыше 1 млн пользователей.
-- Рефакторинг и устранение дефектов в production-приложении.
-- Multi-module, Clean Architecture, MVI/MVVM, Jetpack Compose и XML (ViewBinding).
-- Push через Firebase и Huawei HMS; Sentry, Firebase Crashlytics, AppMetrica.
-Стек: Kotlin, Java, Compose, Coroutines/Flow, Ktor, Retrofit 2, OkHttp 3, DataStore, WorkManager, Lottie, Coil, Glide.
 
+июль 2023 — настоящее время · Webbankir · более 1 млн скачиваний в Google Play · crash-free выше 99,9%
+
+- Разработал калькулятор займа, реализовал оформление, пролонгацию и рефинансирование займов, подписание договоров. Дорабатывал сценарий погашения.
+- Выполнил основную часть редизайна главного экрана для клиентов с активным займом и без него. Разрабатывал компоненты UI Kit.
+- При переносе основных экранов с XML на Jetpack Compose перешёл от MVVM к MVI и разделил функциональность на модули API и реализации (impl). Участвовал в миграции с Java на Kotlin.
+- Разрабатывал Gradle Convention Plugins для общей настройки Android-модулей, Kotlin, Compose, тестов и сборки. Для управления зависимостями использовал Version Catalog и Gradle Kotlin DSL.
+- Работал с Android Keystore, защищённым хранением данных и HMAC-SHA256.
+- Анализирую сбои приложения и исправляю ошибки. Регулярно провожу code review, обсуждаю требования и технические решения с аналитиками, дизайнерами и backend-разработчиками.
 ### Android Developer — R&D Horizont (Минск)
+
 май 2022 — июль 2023 · ETIS, единая транспортная информационная система
-- Создал с нуля и поддерживал приложение для общественного транспорта: реклама, остановки, погода, курс валют; запущено на тестовых автобусах.
-- Геолокация (LocationManager, GeoJson), DownloadManager, MediaPlayer, офлайн-хранение (Room, SQLite).
-- Работа в команде с backend- и frontend-разработчиками и дизайнером.
-Стек: Kotlin, Compose, MVVM/MVI, Dagger Hilt, Clean Architecture, Retrofit, OkHttp, Coroutines, Flow, Room, Voyager, DataStore, Mockk.
 
-## Работа с ИИ и Spec-Driven Development
-- Цикл Spec → Plan → Implement → Verify → Refine; спецификации и планы хранятся в репозитории вместе с кодом.
-- Работаю с LLM-агентами (Claude, Codex, Cursor); подключаю Git, Jira, Figma через MCP; настраивал оркестрацию ИИ-агентов.
-- Я формулирую требования и принимаю архитектурные решения, ревьюю весь код; тесты и pull request — защита от ошибок генерации.
+- Спроектировал архитектуру и разработал приложение для бортовых устройств на Android 7 и 9. Приложение запустили на тестовых автобусах.
+- Реализовал автозапуск при включении устройства, восстановление после завершения процесса и работу без интернета. Геолокацию и обновление приложения вынес в отдельные процессы.
+- Настроил показ остановок, погоды и курсов валют, воспроизведение рекламы по расписанию, фоновую загрузку, кеширование и обновление контента.
+- Устанавливал и настраивал готовые модифицированные прошивки, адаптировал интерфейс под разные разрешения экранов и оптимизировал расход памяти.
+- Разрабатывал компоненты UI Kit, писал unit-тесты. Согласовывал решения с дизайнером и backend-разработчиками.
+## Навыки
 
-## Проекты
-- tmdb_kmp — Kotlin Multiplatform (Android + Desktop), Decompose, Koin, 20+ unit-тестов: github.com/Patotski-AS/tmdb_kmp
-- tmdb_flutter — то же приложение на Flutter (Riverpod 3, go_router, Dio), 45+ unit-тестов: github.com/Patotski-AS/tmdb_flutter
+Языки: Kotlin, Java, Dart
 
-## Образование
-- The Rolling Scopes School — Android Developer (Kotlin), 2021–2022; IT Academy — Java Core, 2020–2021
+Android: Jetpack Compose, XML / ViewBinding, Coroutines / Flow, Navigation, WorkManager, DataStore, Room, Paging 3, Android SDK, Jetpack, Firebase, Huawei HMS
+
+Архитектура: Clean Architecture, MVI, MVVM, Multi-module, SOLID, Clean Code, Single Activity
+
+DI и сеть: Dagger Hilt, Koin, Retrofit, OkHttp, Ktor, REST API, JSON
+
+Кроссплатформа: Kotlin Multiplatform, Decompose, Flutter, Riverpod, go_router, Dio
+
+Качество: MockK, Unit-тесты, Sentry, Firebase Crashlytics, AppMetrica, Code review
+
+Инструменты: Git, GitHub, CI/CD, Gradle Kotlin DSL, Convention Plugins, Version Catalog, ADB
+
+ИИ и методологии: Spec-Driven Development, Оркестрация ИИ-агентов, Claude Code, Codex, Cursor, MCP (Git, Jira, Figma)
+
+## Spec-Driven Development и ИИ-ассистенты
+
+- Начал применять ИИ в личных проектах TMDB. Последние полгода использую корпоративную ИИ-платформу для анализа кода, поиска причин ошибок и разработки новых функций.
+- Самостоятельно настроил оркестрацию агентов. Небольшие задачи выполняет один агент. Для крупных задач один исследует код, второй согласует со мной план, несколько агентов параллельно реализуют его, а отдельный агент проводит ревью.
+- Храню спецификации и планы вместе с кодом, создаю правила и Skills для агентов. Сам принимаю архитектурные решения и проверяю итоговый код.
+## Личные проекты
+
+- Kotlin Multiplatform (Android и Desktop), Decompose, Koin, 20+ unit-тестов — https://github.com/Patotski-AS/tmdb_kmp
+- Flutter, Riverpod 3, go_router, Dio, 45+ unit-тестов — https://github.com/Patotski-AS/tmdb_flutter
+## Образование и курсы
+
+- The Rolling Scopes School — Android Developer (Kotlin), 2021–2022
+- IT Academy — Java Core, 2020–2021
 - СЗТУ (Санкт-Петербург), 2009 — технологии веществ и материалов
-- Сертификаты: Android Kotlin — The Rolling Scopes School, 2022 (app.rs.school/certificate/wul5nbh9); Kotlin — beONmax, 2021; Git — beONmax, 2021; Java Core — IT Academy, 2021
+Сертификат Android Kotlin: https://app.rs.school/certificate/wul5nbh9
 
 ## Дополнительно
+
 Языки: русский — свободно, белорусский — родной, английский — B1 (чтение технической документации и переписка).
-Формат: удалённо; трудовой договор, контракт, ГПХ, ИП или агент.
-Ранее (до 2022): промышленность, инженерные и управленческие роли, включая заместителя директора по коммерческим вопросам.
+
+Формат работы: удалённо; трудовой договор, контракт, ГПХ, ИП или агент.
+
+До 2022 года — инженерные и управленческие должности в промышленности, включая заместителя директора по коммерческим вопросам.
